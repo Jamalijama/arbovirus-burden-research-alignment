@@ -1,0 +1,17 @@
+Virus,Threshold,n_gaps,Overlap_with_-0.25,Countries
+Chikungunya,-0.2,5,4/4,"BOL,DOM,GTM,GUY,SLV"
+Chikungunya,-0.25,4,4/4,"DOM,GTM,GUY,SLV"
+Chikungunya,-0.3,3,3/4,"GTM,GUY,SLV"
+Chikungunya,-0.5,2,2/4,"GTM,GUY"
+Dengue,-0.2,13,12/12,"BGD,BOL,DOM,ETH,GTM,GUY,HND,IDN,MDV,MMR,PHL,SLV,TLS"
+Dengue,-0.25,12,12/12,"BGD,BOL,DOM,ETH,GTM,GUY,HND,IDN,MMR,PHL,SLV,TLS"
+Dengue,-0.3,9,9/12,"BGD,BOL,DOM,ETH,GTM,GUY,MMR,SLV,TLS"
+Dengue,-0.5,4,4/12,"BOL,GTM,GUY,SLV"
+Zika,-0.2,5,4/4,"BOL,DOM,GTM,PER,SLV"
+Zika,-0.25,4,4/4,"BOL,DOM,GTM,SLV"
+Zika,-0.3,4,4/4,"BOL,DOM,GTM,SLV"
+Zika,-0.5,0,0/4,
+WNV,-0.2,3,2/2,"BGR,ROU,USA"
+WNV,-0.25,2,2/2,"BGR,ROU"
+WNV,-0.3,2,2/2,"BGR,ROU"
+WNV,-0.5,0,0/2,
