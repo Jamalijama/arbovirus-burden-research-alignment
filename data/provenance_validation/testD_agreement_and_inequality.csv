@@ -1,0 +1,10 @@
+Section,Label,n,Metric1_name,Metric1,CI_lo,CI_hi,Metric2_name,Metric2,Metric2_lo,Metric2_hi,Gap_or_Bias,Gap_lo,Gap_hi,Gap_p,Extra
+Concordance,OpenDengue v1.3 vs ARCA Dengue (2014-2022 >=50wk),265,Lin_CCC,0.987,0.9727,0.9976,ICC21,0.987,0.9728,0.9976,0.9064,0.325,2.528,,within_10pct=0.849
+Concordance,OpenDengue v1.3 vs GTM/SLV Primary Bulletins,11,Lin_CCC,0.9999,0.9997,1.0,ICC21,0.9999,0.9997,1.0,1.006,0.988,1.026,,ratio range 0.988-1.026
+Inequality,Dengue: Reported (OpenDengue 2008-24),93,CIX_pubs,0.443,0.014,0.872,CIX_burden,0.142,-0.175,0.458,0.301,-0.001,0.681,0.0516,"PopW_Gap=+0.237 (p=0.295, CIX_p=+0.253, CIX_b=+0.016); SII=+0.03 p=0.958 (1.1x); HIC_pub=44.7%_vs_burd=1.7%"
+Inequality,Dengue: Confirmed-Equivalent,93,CIX_pubs,0.443,0.014,0.872,CIX_burden,0.189,-0.166,0.544,0.254,-0.049,0.618,0.1092,"PopW_Gap=+0.168 (p=0.518, CIX_p=+0.253, CIX_b=+0.085); SII=-0.77 p=0.187 (0.2x); HIC_pub=44.7%_vs_burd=2.1%"
+Inequality,Dengue: GBD 2021 Modeled (2008-21),87,CIX_pubs,0.454,-0.066,0.974,CIX_burden,-0.09,-0.522,0.342,0.544,0.088,0.89,0.006,"PopW_Gap=+0.663 (p=0.00275, CIX_p=+0.307, CIX_b=-0.356); SII=+1.04 p=0.00705 (11.0x); HIC_pub=39.0%_vs_burd=1.6%"
+Inequality,Chikungunya: Reported (ARCA 2013-23),33,CIX_pubs,0.482,-0.49,1.453,CIX_burden,-0.133,-0.306,0.039,0.615,-0.03,1.152,0.1036,"PopW_Gap=+0.769 (p=0.0042, CIX_p=+0.395, CIX_b=-0.374); SII=+1.79 p=0.0333 (61.2x); HIC_pub=55.8%_vs_burd=6.6%"
+Inequality,Chikungunya: Clean Weekly (2019-22),18,CIX_pubs,0.38,-0.267,1.027,CIX_burden,0.478,-0.596,1.553,-0.099,-0.243,0.634,0.8528,"PopW_Gap=+0.028 (p=0.728, CIX_p=+0.133, CIX_b=+0.105); SII=+1.30 p=0.139 (19.9x); HIC_pub=2.8%_vs_burd=0.0%"
+Inequality,Zika: Reported (ARCA/IHR),33,CIX_pubs,0.537,-0.446,1.52,CIX_burden,-0.213,-0.427,0.001,0.75,0.086,1.361,0.0,"PopW_Gap=+0.796 (p=0.0023, CIX_p=+0.401, CIX_b=-0.395); SII=+2.23 p=0.00765 (170.2x); HIC_pub=60.5%_vs_burd=3.1%"
+Inequality,WNV: Reported (CDC/ECDC),24,CIX_pubs,0.544,-0.383,1.472,CIX_burden,0.648,-0.733,2.028,-0.104,-0.241,0.712,0.79,"PopW_Gap=-0.059 (p=0.00452, CIX_p=+0.468, CIX_b=+0.527); SII=+1.27 p=0.0622 (18.8x); HIC_pub=100.0%_vs_burd=100.0%"

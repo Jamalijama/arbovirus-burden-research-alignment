@@ -1,0 +1,184 @@
+Virus,ISO3,Country,IncomeGroup,Baseline_Cases,Baseline_Pubs,Baseline_resid_mv,Baseline_Priority_Gap,MC_resid_med,MC_resid_lo95,MC_resid_hi95,P_resid_lt_0,P_resid_lt_neg025,P_priority_gap
+Dengue,BRA,BRAZIL,Upper middle income,31028591,2981,0.309,False,0.36,0.133,0.723,0.0002,0.0,0.0
+Dengue,MEX,MEXICO,Upper middle income,2745401,799,-0.087,False,-0.059,-0.273,0.315,0.624,0.046,0.046
+Dengue,PHL,PHILIPPINES,Upper middle income,2446641,236,-0.218,False,-0.174,-0.379,0.208,0.809,0.3252,0.3252
+Dengue,VNM,VIET NAM,Upper middle income,2205120,457,0.079,False,0.123,-0.085,0.501,0.189,0.0001,0.0001
+Dengue,IDN,INDONESIA,Upper middle income,2095883,450,-0.27,True,-0.239,-0.443,0.141,0.8913,0.473,0.473
+Dengue,IND,INDIA,Lower middle income,1866205,2324,0.146,False,0.108,-0.141,0.539,0.2654,0.0004,0.0004
+Dengue,COL,COLOMBIA,Upper middle income,1619531,709,0.345,False,0.381,0.173,0.756,0.0001,0.0,0.0
+Dengue,MYS,MALAYSIA,Upper middle income,1292193,944,0.466,False,0.5,0.286,0.876,0.0,0.0,0.0
+Dengue,NIC,NICARAGUA,Lower middle income,1123146,134,0.526,False,0.518,0.256,0.969,0.0,0.0,0.0
+Dengue,THA,THAILAND,Upper middle income,1117066,1320,0.532,False,0.562,0.356,0.941,0.0,0.0,0.0
+Dengue,PRY,PARAGUAY,Upper middle income,1071363,47,-0.164,False,-0.116,-0.321,0.271,0.7301,0.1484,0.1484
+Dengue,PER,PERU,Upper middle income,1044710,164,-0.171,False,-0.14,-0.341,0.253,0.754,0.2261,0.2261
+Dengue,ARG,ARGENTINA,Upper middle income,931069,387,-0.044,False,-0.023,-0.228,0.362,0.5461,0.0099,0.0099
+Dengue,LKA,SRI LANKA,Upper middle income,892164,373,0.526,False,0.572,0.367,0.965,0.0,0.0,0.0
+Dengue,BOL,BOLIVIA,Lower middle income,761130,25,-0.484,True,-0.506,-0.756,-0.064,0.9857,0.877,0.8693
+Dengue,HND,HONDURAS,Lower middle income,695839,33,-0.245,False,-0.262,-0.511,0.182,0.8822,0.5286,0.5283
+Dengue,BGD,BANGLADESH,Lower middle income,635899,179,-0.289,True,-0.323,-0.569,0.119,0.9221,0.6399,0.6362
+Dengue,VEN,VENEZUELA,Lower middle income,605989,143,0.066,False,0.041,-0.216,0.498,0.4114,0.0076,0.0076
+Dengue,GTM,GUATEMALA,Upper middle income,444407,23,-0.695,True,-0.657,-0.861,-0.276,1.0,0.9827,0.9683
+Dengue,PAK,PAKISTAN,Lower middle income,418660,594,0.31,False,0.276,0.03,0.726,0.0082,0.0,0.0
+Dengue,CRI,COSTA RICA,High income,346108,63,-0.173,False,-0.179,-0.361,0.183,0.8411,0.2741,0.2739
+Dengue,SLV,EL SALVADOR,Upper middle income,330503,16,-0.489,True,-0.449,-0.648,-0.067,0.9904,0.8476,0.824
+Dengue,KHM,CAMBODIA,Lower middle income,323137,142,0.344,False,0.316,0.063,0.766,0.0023,0.0,0.0
+Dengue,MMR,MYANMAR,Lower middle income,304216,53,-0.23,False,-0.254,-0.495,0.179,0.8691,0.5084,0.5023
+Dengue,ECU,ECUADOR,Upper middle income,304041,109,-0.055,False,-0.022,-0.228,0.355,0.5482,0.0108,0.0108
+Dengue,LAO,LAO PEOPLE'S DEMOCRATIC REPUBLIC,Lower middle income,249219,83,0.417,False,0.4,0.142,0.839,0.0,0.0,0.0
+Dengue,SGP,SINGAPORE,High income,210165,1113,0.596,False,0.531,0.338,0.869,0.0,0.0,0.0
+Dengue,NPL,NEPAL,Lower middle income,167906,97,0.208,False,0.187,-0.063,0.625,0.1188,0.0,0.0
+Dengue,DOM,DOMINICAN REPUBLIC,Upper middle income,161532,41,-0.432,True,-0.407,-0.612,-0.035,0.9839,0.7961,0.7221
+Dengue,PAN,PANAMA,High income,147387,68,-0.089,False,-0.108,-0.284,0.253,0.7269,0.0614,0.0614
+Dengue,CHN,CHINA,Upper middle income,232235,2986,-0.12,False,-0.128,-0.334,0.242,0.7485,0.1845,0.1836
+Dengue,GUY,GUYANA,High income,101857,6,-0.579,True,-0.592,-0.764,-0.247,0.9997,0.9738,0.6781
+Dengue,BFA,BURKINA FASO,Low income,73808,87,0.394,False,0.406,0.155,0.735,0.0,0.0,0.0
+Dengue,SAU,SAUDI ARABIA,High income,72677,490,-0.005,False,-0.046,-0.228,0.302,0.6161,0.0115,0.0115
+Dengue,BLZ,BELIZE,Upper middle income,55941,6,-0.065,False,-0.028,-0.229,0.327,0.5648,0.0126,0.0126
+Dengue,FJI,FIJI,Upper middle income,47073,23,0.298,False,0.333,0.132,0.717,0.0,0.0,0.0
+Dengue,JAM,JAMAICA,Upper middle income,32784,30,0.022,False,0.044,-0.155,0.428,0.4072,0.0001,0.0001
+Dengue,ETH,ETHIOPIA,Low income,29955,45,-0.419,True,-0.422,-0.671,-0.092,0.9933,0.8475,0.6609
+Dengue,SLB,SOLOMON ISLANDS,Lower middle income,28357,10,0.336,False,0.31,0.067,0.748,0.0011,0.0,0.0
+Dengue,MDV,MALDIVES,Upper middle income,27646,6,-0.25,False,-0.231,-0.425,0.13,0.8953,0.4592,0.2167
+Dengue,SDN,SUDAN,Low income,27175,51,0.006,False,0.007,-0.235,0.339,0.4811,0.0156,0.0156
+Dengue,CPV,CABO VERDE,Upper middle income,25803,14,0.352,False,0.384,0.185,0.771,0.0,0.0,0.0
+Dengue,AUS,AUSTRALIA,High income,20864,1254,0.376,False,0.316,0.137,0.659,0.0,0.0,0.0
+Dengue,WSM,SAMOA,Upper middle income,18630,2,-0.069,False,-0.05,-0.23,0.298,0.6158,0.0119,0.0114
+Dengue,BRB,BARBADOS,High income,17306,20,0.242,False,0.222,0.043,0.567,0.0063,0.0,0.0
+Dengue,TTO,TRINIDAD AND TOBAGO,High income,15097,54,0.282,False,0.253,0.08,0.604,0.0014,0.0,0.0
+Dengue,TLS,TIMOR-LESTE,Lower middle income,14314,2,-0.298,False,-0.34,-0.564,0.074,0.947,0.6769,0.5277
+Dengue,HTI,HAITI,Lower middle income,11951,16,-0.209,False,-0.252,-0.494,0.196,0.8711,0.5027,0.4077
+Dengue,BTN,BHUTAN,Lower middle income,10293,9,0.155,False,0.077,-0.157,0.528,0.3329,0.0,0.0
+Dengue,USA,UNITED STATES OF AMERICA,High income,10153,6883,0.32,False,0.241,0.047,0.568,0.005,0.0,0.0
+Dengue,CIV,COTE D'IVOIRE,Lower middle income,10056,21,-0.509,False,-0.569,-0.801,-0.121,0.9932,0.9183,0.6263
+Dengue,MUS,MAURITIUS,Upper middle income,9930,12,-0.163,False,-0.154,-0.348,0.22,0.7919,0.2688,0.0533
+Dengue,MLI,MALI,Low income,9556,13,-0.372,False,-0.376,-0.621,-0.048,0.9882,0.7813,0.4948
+Dengue,AFG,AFGHANISTAN,Low income,7730,12,-0.308,False,-0.307,-0.553,0.012,0.971,0.6407,0.4137
+Dengue,BHS,BAHAMAS,High income,7550,0,-1.259,False,-1.329,-1.47,-1.099,1.0,1.0,0.0976
+Dengue,MRT,MAURITANIA,Lower middle income,7222,7,-0.33,False,-0.378,-0.612,0.051,0.9574,0.7305,0.4961
+Dengue,SYC,SEYCHELLES,High income,7197,2,-0.214,False,-0.242,-0.41,0.078,0.9358,0.473,0.0629
+Dengue,KIR,KIRIBATI,Lower middle income,5526,0,-0.13,False,-0.211,-0.402,0.115,0.9072,0.3854,0.3368
+Dengue,OMN,OMAN,High income,5303,17,-0.601,False,-0.648,-0.825,-0.293,0.9996,0.9854,0.0628
+Dengue,FSM,MICRONESIA (FEDERATED STATES OF),Upper middle income,4720,5,0.547,False,0.58,0.383,0.932,0.0,0.0,0.0
+Dengue,KEN,KENYA,Lower middle income,4443,151,0.275,False,0.207,-0.027,0.665,0.0658,0.0,0.0
+Dengue,MHL,MARSHALL ISLANDS,Upper middle income,4393,3,0.556,False,0.581,0.392,0.926,0.0,0.0,0.0
+Dengue,GRD,GRENADA,Upper middle income,4034,8,0.427,False,0.443,0.248,0.798,0.0,0.0,0.0
+Dengue,TON,TONGA,Upper middle income,3840,2,0.181,False,0.194,0.012,0.539,0.0166,0.0,0.0
+Dengue,LCA,SAINT LUCIA,Upper middle income,3619,0,-0.7,False,-0.744,-0.888,-0.484,1.0,0.9998,0.0221
+Dengue,BRN,BRUNEI DARUSSALAM,High income,3616,6,-0.383,False,-0.426,-0.6,-0.081,0.9914,0.8467,0.0335
+Dengue,VCT,SAINT VINCENT AND THE GRENADINES,Upper middle income,3503,0,-0.454,False,-0.49,-0.634,-0.236,0.9997,0.9687,0.0191
+Dengue,VUT,VANUATU,Lower middle income,3348,4,0.179,False,0.128,-0.098,0.564,0.2156,0.0,0.0
+Dengue,DMA,DOMINICA,Upper middle income,3252,3,0.295,False,0.307,0.119,0.653,0.0003,0.0,0.0
+Dengue,PLW,PALAU,High income,3183,0,-0.032,False,-0.075,-0.228,0.157,0.7591,0.0121,0.0067
+Dengue,STP,SAO TOME AND PRINCIPE,Lower middle income,2847,0,-0.354,False,-0.445,-0.633,-0.112,0.9947,0.8947,0.4697
+Dengue,URY,URUGUAY,High income,2678,83,0.204,False,0.15,-0.022,0.508,0.0514,0.0,0.0
+Dengue,SUR,SURINAME,Upper middle income,2657,8,0.136,False,0.145,-0.046,0.508,0.1168,0.0,0.0
+Dengue,JPN,JAPAN,High income,2468,819,-0.001,False,-0.078,-0.265,0.268,0.6913,0.0402,0.0067
+Dengue,ATG,ANTIGUA AND BARBUDA,High income,2370,0,-0.617,False,-0.679,-0.824,-0.444,1.0,0.9994,0.0163
+Dengue,SEN,SENEGAL,Lower middle income,1208,96,0.512,False,0.438,0.208,0.887,0.0,0.0,0.0
+Dengue,GHA,GHANA,Lower middle income,1163,53,-0.022,False,-0.097,-0.334,0.353,0.6817,0.1955,0.1263
+Dengue,KNA,SAINT KITTS AND NEVIS,High income,1090,6,0.465,False,0.436,0.257,0.763,0.0,0.0,0.0
+Dengue,NRU,NAURU,High income,1080,0,0.172,False,0.124,-0.028,0.354,0.0572,0.0,0.0
+Dengue,TUV,TUVALU,Upper middle income,621,0,0.529,False,0.506,0.35,0.76,0.0,0.0,0.0
+Dengue,CHL,CHILE,High income,502,58,-0.32,False,-0.384,-0.578,-0.035,0.9844,0.7814,0.0002
+Dengue,ITA,ITALY,High income,306,610,0.159,False,0.07,-0.125,0.407,0.2905,0.0,0.0
+Dengue,FRA,FRANCE,High income,237,1612,0.511,False,0.416,0.224,0.754,0.0,0.0,0.0
+Dengue,CAF,CENTRAL AFRICAN REPUBLIC,Low income,207,11,0.397,False,0.377,0.133,0.687,0.0,0.0,0.0
+Dengue,AGO,ANGOLA,Lower middle income,86,10,-0.677,False,-0.77,-1.023,-0.336,0.9998,0.9909,0.0
+Dengue,NER,NIGER,Low income,58,3,-0.586,False,-0.641,-0.891,-0.323,1.0,0.9924,0.0
+Dengue,CMR,CAMEROON,Lower middle income,57,85,0.456,False,0.361,0.122,0.807,0.0,0.0,0.0
+Dengue,TGO,TOGO,Lower middle income,55,6,-0.154,False,-0.237,-0.481,0.183,0.8662,0.476,0.0
+Dengue,BEN,BENIN,Lower middle income,41,24,0.202,False,0.112,-0.131,0.559,0.2621,0.0,0.0
+Dengue,PNG,PAPUA NEW GUINEA,Lower middle income,37,19,-0.003,False,-0.103,-0.345,0.345,0.6924,0.1993,0.0
+Dengue,TZA,UNITED REPUBLIC OF TANZANIA,Lower middle income,34,96,0.366,False,0.27,0.019,0.695,0.0127,0.0,0.0
+Dengue,ESP,SPAIN,High income,21,438,0.235,False,0.131,-0.078,0.474,0.1382,0.0001,0.0
+Dengue,GIN,GUINEA,Lower middle income,2,9,-0.113,False,-0.218,-0.473,0.195,0.8496,0.4329,0.0
+Chikungunya,BRA,Brazil,Upper middle income,1611798,1191,0.619,False,0.612,0.356,0.956,0.0,0.0,0.0
+Chikungunya,DOM,Dominican Republic,Upper middle income,539362,20,-0.287,True,-0.279,-0.517,0.082,0.9336,0.5622,0.5619
+Chikungunya,COL,Colombia,Upper middle income,296376,270,0.477,False,0.465,0.254,0.819,0.0,0.0,0.0
+Chikungunya,CRI,Costa Rica,High income,182059,18,-0.193,False,-0.212,-0.431,0.126,0.8928,0.3944,0.3741
+Chikungunya,PRY,Paraguay,Upper middle income,127791,17,-0.083,False,-0.092,-0.284,0.269,0.687,0.0752,0.0726
+Chikungunya,HND,Honduras,Lower middle income,95093,18,-0.04,False,-0.083,-0.302,0.308,0.6628,0.0814,0.0783
+Chikungunya,NIC,Nicaragua,Lower middle income,79140,29,0.336,False,0.283,0.066,0.672,0.0037,0.0,0.0
+Chikungunya,LCA,Saint Lucia,Upper middle income,73824,1,-0.145,False,-0.141,-0.35,0.17,0.8246,0.1733,0.1617
+Chikungunya,HTI,Haiti,Lower middle income,64774,10,-0.157,False,-0.208,-0.422,0.156,0.8728,0.3884,0.358
+Chikungunya,GTM,Guatemala,Upper middle income,46168,10,-0.55,True,-0.567,-0.755,-0.22,0.9988,0.9611,0.7851
+Chikungunya,SLV,El Salvador,Upper middle income,44315,5,-0.488,True,-0.506,-0.693,-0.156,0.9975,0.9263,0.7516
+Chikungunya,PER,Peru,Upper middle income,34945,47,-0.156,False,-0.169,-0.361,0.189,0.8244,0.3084,0.2359
+Chikungunya,BOL,Bolivia,Lower middle income,31550,15,-0.205,False,-0.241,-0.45,0.165,0.8772,0.479,0.4153
+Chikungunya,ECU,Ecuador,Upper middle income,30412,58,0.154,False,0.141,-0.052,0.512,0.1283,0.0,0.0
+Chikungunya,GUY,Guyana,High income,27690,0,-0.967,True,-1.012,-1.155,-0.775,1.0,1.0,0.5537
+Chikungunya,VEN,Venezuela,Lower middle income,23620,40,0.003,False,-0.041,-0.258,0.365,0.5863,0.0302,0.0245
+Chikungunya,GRD,Grenada,Upper middle income,19251,13,0.874,False,0.887,0.691,1.232,0.0,0.0,0.0
+Chikungunya,MEX,Mexico,Upper middle income,12034,247,0.059,False,0.049,-0.15,0.394,0.3825,0.0002,0.0001
+Chikungunya,BLZ,Belize,Upper middle income,8140,2,-0.06,False,-0.069,-0.245,0.255,0.666,0.021,0.0045
+Chikungunya,JAM,Jamaica,Upper middle income,7175,19,0.208,False,0.199,0.009,0.566,0.0188,0.0,0.0
+Chikungunya,SUR,Suriname,Upper middle income,5995,5,0.187,False,0.178,-0.026,0.515,0.0503,0.0001,0.0
+Chikungunya,PAN,Panama,High income,5284,38,0.169,False,0.131,-0.017,0.466,0.0481,0.0,0.0
+Chikungunya,ARG,Argentina,Upper middle income,4371,96,-0.042,False,-0.046,-0.244,0.316,0.6086,0.0207,0.0022
+Chikungunya,DMA,Dominica,Upper middle income,4042,2,0.415,False,0.417,0.243,0.728,0.0,0.0,0.0
+Chikungunya,BHS,Bahamas,High income,1943,0,-0.869,False,-0.899,-1.038,-0.681,1.0,1.0,0.047
+Chikungunya,KNA,Saint Kitts and Nevis,High income,1786,5,0.645,False,0.629,0.466,0.926,0.0,0.0,0.0
+Chikungunya,ATG,Antigua and Barbuda,High income,1397,0,-0.326,False,-0.371,-0.496,-0.156,0.9994,0.88,0.0237
+Chikungunya,TTO,Trinidad and Tobago,High income,1281,24,0.339,False,0.305,0.15,0.639,0.0005,0.0,0.0
+Chikungunya,BRB,Barbados,High income,953,7,0.23,False,0.207,0.058,0.516,0.0037,0.0,0.0
+Chikungunya,URY,Uruguay,High income,307,29,0.116,False,0.087,-0.096,0.419,0.2239,0.0005,0.0
+Chikungunya,CHL,Chile,High income,267,17,-0.546,False,-0.577,-0.803,-0.246,0.9998,0.9732,0.001
+Chikungunya,VCT,Saint Vincent and the Grenadines,Upper middle income,166,0,-0.168,False,-0.206,-0.409,0.062,0.9384,0.3523,0.0
+Chikungunya,USA,United States of America,High income,108,2534,0.448,False,0.432,0.238,0.675,0.0,0.0,0.0
+Zika,BRA,Brazil,Upper middle income,432220,2105,0.551,False,0.603,0.323,0.965,0.0,0.0,0.0
+Zika,DOM,Dominican Republic,Upper middle income,5584,20,-0.378,True,-0.374,-0.564,0.001,0.9749,0.7411,0.5372
+Zika,COL,Colombia,Upper middle income,94976,337,0.377,False,0.401,0.171,0.768,0.0007,0.0,0.0
+Zika,CRI,Costa Rica,High income,10834,32,-0.117,False,-0.112,-0.317,0.235,0.7452,0.0896,0.0884
+Zika,PRY,Paraguay,Upper middle income,2431,12,-0.225,False,-0.238,-0.45,0.127,0.8976,0.4725,0.2273
+Zika,HND,Honduras,Lower middle income,32256,22,0.002,False,-0.041,-0.296,0.369,0.5855,0.0559,0.0556
+Zika,NIC,Nicaragua,Lower middle income,1726,53,0.698,False,0.59,0.36,0.979,0.0,0.0,0.0
+Zika,LCA,Saint Lucia,Upper middle income,332,0,-0.381,False,-0.426,-0.567,-0.177,0.9988,0.9231,0.0224
+Zika,HTI,Haiti,Lower middle income,3190,7,-0.175,False,-0.273,-0.509,0.101,0.9279,0.5503,0.4768
+Zika,GTM,Guatemala,Upper middle income,12136,16,-0.446,True,-0.443,-0.647,-0.074,0.9913,0.8577,0.7625
+Zika,SLV,El Salvador,Upper middle income,9686,6,-0.466,True,-0.465,-0.66,-0.114,0.9948,0.8866,0.7489
+Zika,PER,Peru,Upper middle income,10710,55,-0.221,False,-0.219,-0.422,0.142,0.8837,0.4282,0.3815
+Zika,BOL,Bolivia,Lower middle income,6663,10,-0.391,True,-0.445,-0.681,-0.031,0.9819,0.8281,0.7246
+Zika,ECU,Ecuador,Upper middle income,6734,69,0.146,False,0.143,-0.065,0.507,0.1437,0.0,0.0
+Zika,GUY,Guyana,High income,33,1,-0.598,False,-0.67,-0.861,-0.362,1.0,0.9956,0.0005
+Zika,VEN,Venezuela,Lower middle income,62070,35,-0.167,False,-0.199,-0.46,0.212,0.8381,0.3785,0.3774
+Zika,GRD,Grenada,Upper middle income,454,8,0.752,False,0.757,0.563,1.104,0.0,0.0,0.0
+Zika,MEX,Mexico,Upper middle income,12850,285,-0.121,False,-0.117,-0.326,0.237,0.7352,0.1363,0.1304
+Zika,BLZ,Belize,Upper middle income,5693,3,0.047,False,0.068,-0.128,0.403,0.3175,0.0008,0.0008
+Zika,JAM,Jamaica,Upper middle income,7132,16,0.066,False,0.076,-0.12,0.439,0.3251,0.0007,0.0007
+Zika,SUR,Suriname,Upper middle income,3045,8,0.392,False,0.393,0.2,0.752,0.0,0.0,0.0
+Zika,PAN,Panama,High income,8546,36,-0.049,False,-0.046,-0.25,0.304,0.616,0.0251,0.025
+Zika,ARG,Argentina,Upper middle income,871,123,-0.06,False,-0.086,-0.296,0.269,0.6866,0.0906,0.0237
+Zika,DMA,Dominica,Upper middle income,1233,1,0.283,False,0.289,0.106,0.582,0.0016,0.0,0.0
+Zika,BHS,Bahamas,High income,535,0,-0.99,False,-1.01,-1.168,-0.789,1.0,1.0,0.0767
+Zika,KNA,Saint Kitts and Nevis,High income,590,2,0.324,False,0.323,0.13,0.599,0.0014,0.0,0.0
+Zika,ATG,Antigua and Barbuda,High income,562,1,-0.057,False,-0.068,-0.244,0.212,0.7092,0.0211,0.0087
+Zika,TTO,Trinidad and Tobago,High income,722,23,0.241,False,0.204,0.038,0.537,0.0092,0.0,0.0
+Zika,BRB,Barbados,High income,865,10,0.274,False,0.271,0.077,0.594,0.0041,0.0,0.0
+Zika,URY,Uruguay,High income,4,50,0.405,False,0.308,0.023,0.66,0.0181,0.0,0.0
+Zika,VCT,Saint Vincent and the Grenadines,Upper middle income,589,0,-0.14,False,-0.176,-0.323,0.065,0.9263,0.2035,0.0251
+Zika,USA,United States of America,High income,236,4379,0.338,False,0.291,0.095,0.552,0.0016,0.0,0.0
+Zika,CAN,Canada,High income,74,359,0.088,False,0.029,-0.168,0.329,0.4061,0.0018,0.0
+WNV,AUT,Austria,High income,108,148,0.253,False,0.226,0.078,0.561,0.0004,0.0,0.0
+WNV,BEL,Belgium,High income,8,110,0.203,False,0.173,0.025,0.502,0.0085,0.0,0.0
+WNV,BGR,Bulgaria,High income,57,8,-0.401,True,-0.427,-0.587,-0.129,0.9979,0.8803,0.873
+WNV,CYP,Cyprus,High income,34,7,-0.067,False,-0.081,-0.236,0.202,0.7183,0.0161,0.0152
+WNV,CZE,Czechia,High income,17,101,0.319,False,0.286,0.143,0.622,0.0,0.0,0.0
+WNV,DEU,Germany,High income,175,490,-0.109,False,-0.14,-0.299,0.173,0.8069,0.1134,0.1134
+WNV,DNK,Denmark,High income,1,25,-0.122,False,-0.136,-0.296,0.171,0.8162,0.0975,0.0
+WNV,GRC,Greece,High income,2093,149,0.273,False,0.26,0.093,0.556,0.0009,0.0,0.0
+WNV,ESP,Spain,High income,277,323,0.036,False,0.0,-0.148,0.329,0.4991,0.0003,0.0003
+WNV,FIN,Finland,High income,4,33,0.032,False,0.006,-0.139,0.33,0.4846,0.0,0.0
+WNV,FRA,France,High income,151,540,0.081,False,0.052,-0.11,0.367,0.3329,0.0,0.0
+WNV,HRV,Croatia,High income,136,31,0.188,False,0.17,0.01,0.484,0.017,0.0,0.0
+WNV,HUN,Hungary,High income,638,86,0.166,False,0.146,-0.016,0.46,0.044,0.0,0.0
+WNV,IRL,Ireland,High income,4,21,-0.353,False,-0.365,-0.532,-0.099,0.9954,0.8119,0.0
+WNV,ITA,Italy,High income,2883,482,-0.071,False,-0.098,-0.262,0.211,0.7329,0.0371,0.0371
+WNV,MLT,Malta,High income,1,0,-0.471,False,-0.509,-0.653,-0.323,1.0,0.9962,0.0
+WNV,NLD,Netherlands,High income,14,191,0.202,False,0.172,0.021,0.502,0.0097,0.0,0.0
+WNV,POL,Poland,High income,3,46,-0.276,False,-0.293,-0.474,-0.056,0.9906,0.6503,0.0
+WNV,PRT,Portugal,High income,1,48,0.199,False,0.184,0.014,0.472,0.0167,0.0,0.0
+WNV,ROU,Romania,High income,946,40,-0.396,True,-0.421,-0.58,-0.115,0.9966,0.8692,0.8692
+WNV,SWE,Sweden,High income,16,130,0.278,False,0.248,0.103,0.58,0.0001,0.0,0.0
+WNV,SVN,Slovenia,High income,13,17,0.208,False,0.186,0.039,0.51,0.004,0.0,0.0
+WNV,SVK,Slovakia,High income,12,23,0.06,False,0.032,-0.119,0.358,0.3998,0.0,0.0
+WNV,USA,United States,High income,31536,3879,-0.233,False,-0.243,-0.41,-0.025,0.9854,0.4685,0.4685

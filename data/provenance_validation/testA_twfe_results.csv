@@ -1,0 +1,18 @@
+Virus,Model,Outcome,N,Countries,R2_incl_FE,b_lc,se_lc,p_lc,b_lgdp_tv_raw,se_lgdp_tv_raw,p_lgdp_tv_raw,b_lc_x_LMIC,se_lc_x_LMIC,p_lc_x_LMIC,b_epi_shock_2x,se_epi_shock_2x,p_epi_shock_2x,b_epi_shock_5x,se_epi_shock_5x,p_epi_shock_5x
+Dengue,TWFE (Country FE + Year FE),Pubs_t,1160,93,0.9353,0.0153,0.013,0.2399130024008819,,,,,,,,,,,,
+Dengue,TWFE (Country FE + Year FE),Pubs_t1,1074,81,0.9387,0.0164,0.0151,0.2786101629932876,,,,,,,,,,,,
+Dengue,TWFE (Country FE + Year FE),Pubs_t2,998,73,0.9451,-0.0025,0.0132,0.8506554746835469,,,,,,,,,,,,
+Dengue,TWFE (Country FE + Year FE; explicit Article/Review DT filter),Pubs_ar_t2,998,73,0.9451,-0.0025,0.0132,0.8506554746835469,,,,,,,,,,,,
+Dengue,TWFE + time-varying WHO GDP_pc (2008-22),Pubs_t,1064,81,0.9384,0.0021,0.0114,0.8567322318783701,0.2075,0.2116,0.3297348114264933,,,,,,,,,
+Dengue,TWFE + time-varying WHO GDP_pc (2008-22),Pubs_t2,988,73,0.9473,-0.0073,0.0119,0.5380266073858189,0.3368,0.2223,0.1342182084259194,,,,,,,,,
+Dengue,TWFE + (Cases x LMIC) + Income x Year FE,Pubs_t,1160,93,0.936,0.0,0.0204,0.9981618315500996,,,,0.0208,0.027,0.4430678525736112,,,,,,
+Dengue,TWFE + (Cases x LMIC) + Income x Year FE,Pubs_t2,998,73,0.9455,-0.0072,0.0235,0.7607249126032329,,,,0.0069,0.0286,0.8099700501367648,,,,,,
+Dengue,TWFE epidemic surge (>2x country median),Pubs_t,1160,93,0.9355,,,,,,,,,,0.0375,0.0185,0.0460516150018669,,,
+Dengue,TWFE epidemic surge (>2x country median),Pubs_t2,998,73,0.9451,,,,,,,,,,0.0064,0.021,0.7595668144523625,,,
+Dengue,TWFE major outbreak (>5x country median),Pubs_t,1160,93,0.9351,,,,,,,,,,,,,0.0197,0.0301,0.5153259699679928
+Dengue,TWFE major outbreak (>5x country median),Pubs_t2,998,73,0.9452,,,,,,,,,,,,,-0.0194,0.0335,0.5644185141462679
+Chikungunya,CHIKV TWFE clean weekly (2019-2022),Pubs_t,81,24,0.9418,0.0723,0.1084,0.5114983334287362,,,,,,,,,,,,
+Chikungunya,CHIKV TWFE clean weekly (2019-2022),Pubs_t1,81,24,0.9495,0.0164,0.1191,0.8918392635004182,,,,,,,,,,,,
+Chikungunya,CHIKV TWFE clean weekly (2019-2022),Pubs_t2,81,24,0.951,0.0749,0.0758,0.3332749002232544,,,,,,,,,,,,
+Chikungunya,CHIKV TWFE all ARCA (2014-2022),Pubs_t,230,33,0.8938,0.0402,0.0239,0.102136636505228,,,,,,,,,,,,
+Chikungunya,CHIKV TWFE all ARCA (2014-2022),Pubs_t2,230,33,0.9296,0.0411,0.0161,0.0159323375813045,,,,,,,,,,,,

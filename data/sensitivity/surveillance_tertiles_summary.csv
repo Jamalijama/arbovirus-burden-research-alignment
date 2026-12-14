@@ -1,0 +1,4 @@
+Tertile,n,Median_Ratio,OD_Spearman_rho,OD_p,GBD_Spearman_rho,GBD_p,Mean_OD_resid,Mean_GBD_resid
+High reporting (lowest ratio),29,2.54,0.718,1.1544576667750327e-05,0.688,3.662489130597526e-05,-0.018,0.097
+Medium reporting,29,9.23,0.866,1.2692746481127704e-09,0.86,2.1950954579778268e-09,-0.051,-0.027
+Low reporting (highest ratio),29,99.29,0.457,0.01265358809653611,0.65,0.00013688024553600874,0.069,-0.07

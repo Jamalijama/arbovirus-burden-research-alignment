@@ -1,0 +1,6 @@
+Group,n_papers,Intl_collab_pct,Domestic_only_pct,Any_funding_pct,HIC_agency_funding_pct,HIC_coauthor_pct
+"Gap priority (DOM,GTM,GUY,SLV)",35,94.3,5.7,48.6,20.0,80.0
+Under-researched Americas (resid_mv<0),302,74.8,25.2,73.2,23.5,91.4
+LMIC endemic (non-HIC),5689,47.7,52.3,72.3,17.1,44.4
+Core Hub countries (Top 8),7255,43.9,56.1,74.7,30.6,69.1
+High-income only (no LMIC),3697,26.5,73.5,71.8,40.0,100.0

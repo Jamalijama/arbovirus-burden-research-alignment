@@ -1,0 +1,32 @@
+MIT License (Code) / CC BY 4.0 (Processed Data, Third-Party Caveats Apply)
+
+Copyright (c) 2026 Si-Rui Yan, Jing Li, Tao Jiang, Li-Li Bao et al.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the software scripts in this repository, to deal in the software without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the software,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+--------------------------------------------------------------------------------
+Processed Data License (CC BY 4.0) and Third-Party Data Restrictions
+
+Unless otherwise noted below, derived summary tables in `data/` and
+`supplementary/` are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Third-party licensing caveats:
+1. Web of Science Core Collection: Raw Clarivate records are excluded and remain
+   governed by Clarivate institutional subscription terms.
+2. IHME Global Burden of Disease (GBD) 2021: Source extracts and country-level
+   modeled incidence totals are excluded. Any GBD 2021-derived aggregate figures
+   or regression residuals remain subject to the IHME Free-of-Charge
+   Non-Commercial User Agreement (non-commercial reuse only):
+   https://www.healthdata.org/data-tools-practices/data-practices/ihme-free-charge-non-commercial-user-agreement

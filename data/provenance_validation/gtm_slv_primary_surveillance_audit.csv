@@ -1,0 +1,45 @@
+ISO3,Country,Virus,Year,OpenDengue_v1_3,OD_Imputed_Cases,OD_Source_Cat,OD_Case_Def,ARCA_Cases,ARCA_Max_Week,Primary_MoH_PAHO_Benchmark,Provenance_and_Validation_Note
+GTM,Guatemala,Dengue,2008,3227.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2009,10200.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2010,16842.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2011,2553.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2012,9331.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2013,11703.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2014,19863.0,0.0,WHOPAHO,Total,19797.0,53.0,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2015,18685.0,0.0,WHOPAHO,Total,18058.0,52.0,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2016,9070.0,0.0,WHOPAHO,Total,8844.0,52.0,8844.0,"LNS-MSPAS 2000–2016 benchmark (Castillo Signor et al. 2020): 91,554 sera tested, 7,097 (7.75%) RT-qPCR/culture/NS1+, 19,290 (21.1%) IgM+; 7.75% applied as constant-positivity proxy across 2008–2024."
+GTM,Guatemala,Dengue,2017,4308.0,1172.0,WHOPAHO,Total,4214.0,52.0,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2018,7592.0,0.0,WHOPAHO,Total,6830.0,52.0,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2019,50886.0,0.0,WHOPAHO,Total,50432.0,52.0,50432.0,"MSPAS Guatemala annual report / ARCA exact match (99.1% of OD 50,886)"
+GTM,Guatemala,Dengue,2020,6075.0,0.0,WHOPAHO,Total,5983.0,53.0,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2021,2959.0,0.0,WHOPAHO,Total,2352.0,52.0,,WHOPAHO statutory notification via national MoH
+GTM,Guatemala,Dengue,2022,8553.0,0.0,WHOPAHO,Total,8407.0,52.0,8376.0,"MSPAS Guatemala EW 52 bulletin (97.9% of OD 8,553)"
+GTM,Guatemala,Dengue,2023,73975.0,0.0,WHOPAHO,Total,1729.0,12.0,72358.0,"MSPAS Guatemala EW 52 final 72,358 (PAHO interim 53,705, 124 severe; 97.8% of OD 73,975; ARCA truncated EW12=1,729)"
+GTM,Guatemala,Dengue,2024,188585.0,0.0,WHOPAHO,Total,,,188585.0,"PAHO/WHO & MSPAS EW 52 final (100.0% match to OD 188,585; ~9.0% lab-confirmed EW14; DENV-1..4 co-circulation)"
+SLV,El Salvador,Dengue,2008,5774.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2009,14928.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2010,22221.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2011,20623.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2012,43163.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2013,28877.0,0.0,WHOPAHO,Total,,,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2014,53460.0,0.0,WHOPAHO,Total,53460.0,53.0,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2015,50169.0,226.0,WHOPAHO,Total,50169.0,52.0,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2016,8789.0,126.0,WHOPAHO,Total,8789.0,52.0,8789.0,"INS-MINSAL Alerta (Hernandez Avila & Pleites Sandoval 2019): among 426 dengue-surveillance sera EW 26–52, 30.8% (131/426) carried non-dengue arboviral IgM—22.3% (95/426) CHIKV alone, 5.6% (24/426) ZIKV alone, and 2.8% (12/426) dual IgM."
+SLV,El Salvador,Dengue,2017,4402.0,109.0,WHOPAHO,Total,4297.0,52.0,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2018,8448.0,0.0,WHOPAHO,Total,8448.0,52.0,8448.0,MINSAL El Salvador / PAHO exact match (100.0% of OD & ARCA)
+SLV,El Salvador,Dengue,2019,27490.0,206.0,WHOPAHO,Total,27470.0,52.0,27470.0,"MINSAL Boletin Epidemiologico EW 52: 27,470 suspected (99.9% of OD 27,490), 440 probable, 636 (2.32%) lab-confirmed, 14 deaths"
+SLV,El Salvador,Dengue,2020,5450.0,0.0,WHOPAHO,Total,5450.0,53.0,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2021,5752.0,115.0,WHOPAHO,Total,5752.0,52.0,,WHOPAHO statutory notification via national MoH
+SLV,El Salvador,Dengue,2022,16542.0,905.0,WHOPAHO,Total,16542.0,52.0,16542.0,"MINSAL Boletin Epidemiologico EW 52: 16,542 suspected (100.0% match to OD & ARCA!), 38 probable, 57 (0.34%) lab-confirmed, 0 deaths"
+SLV,El Salvador,Dengue,2023,5863.0,0.0,WHOPAHO,Total,1039.0,12.0,5934.0,"MINSAL Boletin Epidemiologico EW 52: 5,934 suspected (101.2% of OD 5,863; ARCA EW12=1,039), 17 probable, 54 (0.91%) lab-confirmed"
+SLV,El Salvador,Dengue,2024,8552.0,0.0,WHOPAHO,Total,,,8552.0,"PAHO/WHO & MINSAL EW 52 final: 8,552 total/suspected (100.0% match to OD!), 764 (8.93%) lab-confirmed, 9 deaths; Pooled 4-year lab confirmation across accessible EW 52 disaggregated bulletins (2019, 2022–2024) = 2.58% (1,511/58,498)"
+GTM,Guatemala,Chikungunya,2014,,,PAHO/ARCA,Suspected+Confirmed,3096.0,53.0,,First autochthonous cases confirmed Sep 2014 (Escuintla); syndromic surveillance
+GTM,Guatemala,Chikungunya,2015,,,PAHO/ARCA,Suspected+Confirmed,28882.0,52.0,29554.0,"PAHO/MSPAS official 2015 total 29,554 (183/100k; 97.7% match with ARCA 28,882)"
+GTM,Guatemala,Chikungunya,2013-2023 Total,,,PAHO/ARCA,Suspected+Confirmed,46168.0,12.0,46840.0,"ARCA terminates EW12 of 2023 (199 cases); V1 replaces 2015 with PAHO 29,554"
+SLV,El Salvador,Chikungunya,2014,,,PAHO/ARCA,Suspected+Confirmed,877.0,53.0,135226.0,"CRITICAL ARCA UNDER-COUNT: MINSAL/PAHO 2014 primary epidemic 135,226 clinically suspected plus 157 laboratory-confirmed notifications (135,383 combined total shifted by ARCA PDF scrape to Guadeloupe) vs 877 recorded in ARCA; V1 conservatively substitutes 135,226 suspected."
+SLV,El Salvador,Chikungunya,2015,,,PAHO/ARCA,Suspected+Confirmed,33022.0,52.0,64000.0,"MINSAL/PAHO 2015 wave ~64,000 suspected vs ARCA 33,022 (conservative V1 keeps 33,022; full 2014+2015=209,642)"
+SLV,El Salvador,Chikungunya,2013-2023 Total,,,PAHO/ARCA,Suspected+Confirmed,44315.0,12.0,178664.0,"ARCA terminates EW12 of 2023; replacing 2014 alone raises SLV total 4.0x to 178,664 (deepening gap)"
+GTM,Guatemala,Zika,2015-2017,,,PAHO IHR,Suspected+Confirmed,4765.0,52.0,4161.0,"PAHO IHR cumulative 2015-2017: 3,373 suspected + 788 lab-confirmed (18.9% confirmed); ARCA starts 2016"
+GTM,Guatemala,Zika,2015-2023 Total,,,PAHO IHR+ARCA,Suspected+Confirmed,12136.0,12.0,11532.0,"ARCA terminates EW12 of 2023; V1 combines PAHO IHR 2015-2017 (4,161) + ARCA 2018-2023 (7,371)"
+SLV,El Salvador,Zika,2015-2017,,,PAHO IHR,Suspected+Confirmed,7873.0,52.0,11503.0,"ARCA omits late-2015, EW1-9 2016, and ALL of 2017; PAHO IHR 2015-2017: 11,452 suspected + 51 lab-confirmed (0.44%)"
+SLV,El Salvador,Zika,2015-2023 Total,,,PAHO IHR+ARCA,Suspected+Confirmed,9686.0,12.0,13316.0,"Correcting missing 2015 & 2017 years raises SLV Zika total 1.37x to 13,316; Barrientos Llovet 2018 (Alerta) confirmed 35/102 early hospital cases by RT-PCR"

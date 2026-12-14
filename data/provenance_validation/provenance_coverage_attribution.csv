@@ -1,0 +1,12 @@
+Cohort,Variable,Provenance_Metric,Spearman_rho_with_resid_mv,Spearman_p,Single_Add_beta,Single_Add_SE,Single_Add_p,Joint_6Cov_beta,Joint_6Cov_SE,Joint_6Cov_p
+Dengue (n=93),temporal_coverage_pct,OpenDengue temporal coverage (% of 2008-2024 years),0.0751,0.4745,0.0745,0.063,0.2405,0.1337,0.0831,0.1114
+Dengue (n=93),high_res_year_share,Sub-annual (weekly/monthly) reporting share,0.0662,0.5282,0.0198,0.0463,0.6699,0.1179,0.0607,0.0553
+Dengue (n=93),is_moh_dom,Direct MoH dominant source (indicator),0.124,0.2362,0.0577,0.0439,0.1921,-0.0222,0.0586,0.7056
+Dengue (n=93),is_lit_dom,Literature/Tycho dominant source (indicator),0.1732,0.0968,0.0675,0.0413,0.1057,0.0871,0.0429,0.0457
+Dengue (n=93),is_conf_prob_dom,Confirmed/probable dominant case definition (indicator),0.2234,0.0314,0.1084,0.0454,0.0191,0.0982,0.0623,0.1189
+Dengue (n=93),is_def_switcher,Case-definition switcher (>1 definition),0.2207,0.0335,0.0933,0.0406,0.0239,0.0471,0.046,0.3089
+Dengue (n=93),imp_case_pct,OpenDengue imputed case share (%),-0.2533,0.0143,0.0033,0.0429,0.939,,,
+Dengue (n=93),moh_case_share,Direct MoH case share (continuous),0.1318,0.2078,0.0546,0.0441,0.2192,,,
+Dengue (n=93),confirmed_case_share,Confirmed/probable case-definition share (continuous),0.156,0.1354,0.0564,0.0415,0.1779,,,
+Chikungunya (n=33),arca_eff_yrs,ARCA effective active reporting years,0.0428,0.8131,,,,,,
+Zika (n=33),arca_eff_yrs,ARCA effective active reporting years,0.127,0.4813,,,,,,

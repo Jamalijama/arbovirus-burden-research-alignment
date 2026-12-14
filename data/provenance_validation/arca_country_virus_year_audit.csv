@@ -1,0 +1,1147 @@
+ISO3,arca_country,virus_y,year,n_weeks,min_week,max_week,sum_weekly,max_cum
+ARG,Argentina,Chikungunya,2013,1,52,52,0,0
+ARG,Argentina,Chikungunya,2014,12,5,53,0,0
+ARG,Argentina,Chikungunya,2015,12,4,52,0,0
+ARG,Argentina,Chikungunya,2016,12,4,52,3716,3716
+ARG,Argentina,Chikungunya,2017,12,4,52,0,0
+ARG,Argentina,Chikungunya,2018,52,1,52,0,0
+ARG,Argentina,Chikungunya,2019,52,1,52,0,0
+ARG,Argentina,Chikungunya,2020,53,1,53,0,0
+ARG,Argentina,Chikungunya,2021,10,43,52,0,0
+ARG,Argentina,Chikungunya,2022,52,1,52,0,0
+ARG,Argentina,Chikungunya,2023,5,4,8,655,655
+ARG,Argentina,Dengue,2014,53,1,53,3270,3270
+ARG,Argentina,Dengue,2015,51,1,52,4774,4774
+ARG,Argentina,Dengue,2016,52,1,52,79455,79455
+ARG,Argentina,Dengue,2017,33,1,33,560,560
+ARG,Argentina,Dengue,2018,34,1,52,1829,1829
+ARG,Argentina,Dengue,2019,52,1,52,3220,3220
+ARG,Argentina,Dengue,2020,53,1,53,59358,59358
+ARG,Argentina,Dengue,2021,10,43,52,3972,3972
+ARG,Argentina,Dengue,2022,46,1,46,815,815
+ARG,Argentina,Dengue,2023,9,4,12,14224,14224
+ARG,Argentina,Zika,2016,52,1,52,128,128
+ARG,Argentina,Zika,2017,52,1,52,684,684
+ARG,Argentina,Zika,2018,20,33,52,57,57
+ARG,Argentina,Zika,2019,52,1,52,2,2
+ARG,Argentina,Zika,2021,10,43,52,0,0
+ARG,Argentina,Zika,2022,52,1,52,0,0
+ARG,Argentina,Zika,2023,12,1,12,0,0
+ATG,Antigua and Barbuda,Chikungunya,2013,1,52,52,0,0
+ATG,Antigua and Barbuda,Chikungunya,2014,12,5,53,416,416
+ATG,Antigua and Barbuda,Chikungunya,2015,12,4,52,941,941
+ATG,Antigua and Barbuda,Chikungunya,2016,12,4,52,40,40
+ATG,Antigua and Barbuda,Dengue,2014,26,28,53,37,37
+ATG,Antigua and Barbuda,Dengue,2015,48,4,51,16,16
+ATG,Antigua and Barbuda,Dengue,2016,52,1,52,103,103
+ATG,Antigua and Barbuda,Dengue,2017,45,8,52,1,1
+ATG,Antigua and Barbuda,Dengue,2018,45,8,52,8,8
+ATG,Antigua and Barbuda,Dengue,2019,49,4,52,1223,1223
+ATG,Antigua and Barbuda,Dengue,2020,53,1,53,407,407
+ATG,Antigua and Barbuda,Dengue,2021,45,8,52,46,46
+ATG,Antigua and Barbuda,Dengue,2022,49,4,52,4,4
+ATG,Antigua and Barbuda,Dengue,2023,5,8,12,5,5
+ATG,Antigua and Barbuda,Zika,2016,50,3,52,562,562
+BHS,Bahamas,Chikungunya,2013,1,52,52,0,0
+BHS,Bahamas,Chikungunya,2014,12,5,53,1641,1641
+BHS,Bahamas,Chikungunya,2015,12,4,52,226,226
+BHS,Bahamas,Chikungunya,2016,12,4,52,76,76
+BHS,Bahamas,Dengue,2014,50,4,53,146,146
+BHS,Bahamas,Dengue,2015,51,2,52,10,10
+BHS,Bahamas,Dengue,2016,51,1,51,892,892
+BHS,Bahamas,Dengue,2017,52,1,52,14,14
+BHS,Bahamas,Dengue,2018,52,1,52,10,10
+BHS,Bahamas,Dengue,2019,52,1,52,27,27
+BHS,Bahamas,Dengue,2020,53,1,53,3,3
+BHS,Bahamas,Zika,2016,52,1,52,449,449
+BHS,Bahamas,Zika,2017,52,1,52,86,86
+BLZ,Belize,Chikungunya,2013,1,52,52,0,0
+BLZ,Belize,Chikungunya,2014,12,5,53,0,0
+BLZ,Belize,Chikungunya,2015,12,4,52,0,0
+BLZ,Belize,Chikungunya,2016,11,4,48,59,59
+BLZ,Belize,Chikungunya,2018,52,1,52,477,477
+BLZ,Belize,Chikungunya,2019,52,1,52,3189,3189
+BLZ,Belize,Chikungunya,2020,53,1,53,1079,1079
+BLZ,Belize,Chikungunya,2021,52,1,52,737,737
+BLZ,Belize,Chikungunya,2022,52,1,52,2509,2509
+BLZ,Belize,Chikungunya,2023,12,1,12,90,90
+BLZ,Belize,Dengue,2014,53,1,53,5077,5077
+BLZ,Belize,Dengue,2015,52,1,52,5691,5691
+BLZ,Belize,Dengue,2016,52,1,52,4899,4899
+BLZ,Belize,Dengue,2017,52,1,52,3042,3042
+BLZ,Belize,Dengue,2018,52,1,52,2326,2326
+BLZ,Belize,Dengue,2019,52,1,52,13316,13316
+BLZ,Belize,Dengue,2020,53,1,53,2785,2785
+BLZ,Belize,Dengue,2021,52,1,52,1251,1251
+BLZ,Belize,Dengue,2022,52,1,52,3479,3479
+BLZ,Belize,Dengue,2023,12,1,12,1023,1023
+BLZ,Belize,Zika,2016,52,1,52,899,899
+BLZ,Belize,Zika,2017,52,1,52,1132,1132
+BLZ,Belize,Zika,2018,52,1,52,126,126
+BLZ,Belize,Zika,2020,52,2,53,939,939
+BLZ,Belize,Zika,2022,52,1,52,2508,2508
+BLZ,Belize,Zika,2023,12,1,12,89,89
+BOL,Bolivia,Chikungunya,2013,1,52,52,0,0
+BOL,Bolivia,Chikungunya,2014,12,5,53,0,0
+BOL,Bolivia,Chikungunya,2015,12,4,52,575,575
+BOL,Bolivia,Chikungunya,2016,11,4,48,20673,20673
+BOL,Bolivia,Chikungunya,2017,10,13,52,3358,3358
+BOL,Bolivia,Chikungunya,2018,52,1,52,2514,2514
+BOL,Bolivia,Chikungunya,2019,52,1,52,929,929
+BOL,Bolivia,Chikungunya,2020,53,1,53,1913,1913
+BOL,Bolivia,Chikungunya,2021,52,1,52,404,404
+BOL,Bolivia,Chikungunya,2022,52,1,52,249,249
+BOL,Bolivia,Chikungunya,2023,12,1,12,935,935
+BOL,Bolivia,Dengue,2014,53,1,53,22625,22625
+BOL,Bolivia,Dengue,2015,52,1,52,27099,27099
+BOL,Bolivia,Dengue,2016,52,1,52,32386,32386
+BOL,Bolivia,Dengue,2017,52,1,52,9239,9239
+BOL,Bolivia,Dengue,2018,52,1,52,7727,7727
+BOL,Bolivia,Dengue,2019,52,1,52,19987,19987
+BOL,Bolivia,Dengue,2020,53,1,53,111347,111347
+BOL,Bolivia,Dengue,2021,52,1,52,8947,8947
+BOL,Bolivia,Dengue,2022,52,1,52,16544,16544
+BOL,Bolivia,Dengue,2023,12,1,12,91112,91112
+BOL,Bolivia,Zika,2016,52,1,52,1294,1294
+BOL,Bolivia,Zika,2017,52,1,52,1736,1736
+BOL,Bolivia,Zika,2018,52,1,52,1736,1736
+BOL,Bolivia,Zika,2019,52,1,52,293,293
+BOL,Bolivia,Zika,2020,53,1,53,728,728
+BOL,Bolivia,Zika,2021,52,1,52,125,125
+BOL,Bolivia,Zika,2022,52,1,52,190,190
+BOL,Bolivia,Zika,2023,12,1,12,561,561
+BRA,Brazil,Chikungunya,2013,1,52,52,0,0
+BRA,Brazil,Chikungunya,2014,12,5,53,2095,2095
+BRA,Brazil,Chikungunya,2015,12,4,52,16411,16411
+BRA,Brazil,Chikungunya,2016,12,4,52,558542,558542
+BRA,Brazil,Chikungunya,2017,10,8,52,195962,195962
+BRA,Brazil,Chikungunya,2018,1,52,52,87687,87687
+BRA,Brazil,Chikungunya,2019,52,1,52,178147,178147
+BRA,Brazil,Chikungunya,2020,53,1,53,98177,98177
+BRA,Brazil,Chikungunya,2021,52,1,52,132587,132587
+BRA,Brazil,Chikungunya,2022,52,1,52,265289,265289
+BRA,Brazil,Chikungunya,2023,12,1,12,76901,76901
+BRA,Brazil,Dengue,2014,53,1,53,591080,591080
+BRA,Brazil,Dengue,2015,52,1,52,1649008,1649008
+BRA,Brazil,Dengue,2016,52,1,52,1500535,1500535
+BRA,Brazil,Dengue,2017,52,1,52,252054,252054
+BRA,Brazil,Dengue,2018,28,1,52,265934,265934
+BRA,Brazil,Dengue,2019,52,1,52,2248570,2248570
+BRA,Brazil,Dengue,2020,53,1,53,1467142,1467142
+BRA,Brazil,Dengue,2021,52,1,52,975474,975474
+BRA,Brazil,Dengue,2022,52,1,52,2363490,2363490
+BRA,Brazil,Dengue,2023,12,1,12,724234,724234
+BRA,Brazil,Zika,2016,52,1,52,273904,273904
+BRA,Brazil,Zika,2017,52,1,52,31754,31754
+BRA,Brazil,Zika,2018,52,1,52,19020,19020
+BRA,Brazil,Zika,2019,52,1,52,30500,30500
+BRA,Brazil,Zika,2020,53,1,53,18941,18941
+BRA,Brazil,Zika,2021,52,1,52,17496,17496
+BRA,Brazil,Zika,2022,52,1,52,34176,34176
+BRA,Brazil,Zika,2023,12,1,12,6429,6429
+BRB,Barbados,Chikungunya,2013,1,52,52,0,0
+BRB,Barbados,Chikungunya,2014,12,5,53,394,394
+BRB,Barbados,Chikungunya,2015,12,4,52,392,392
+BRB,Barbados,Chikungunya,2016,12,4,52,86,86
+BRB,Barbados,Chikungunya,2019,1,52,52,1,1
+BRB,Barbados,Chikungunya,2020,18,36,53,80,80
+BRB,Barbados,Chikungunya,2022,52,1,52,0,0
+BRB,Barbados,Chikungunya,2023,12,1,12,0,0
+BRB,Barbados,Dengue,2014,30,24,53,1728,1728
+BRB,Barbados,Dengue,2015,33,20,52,391,391
+BRB,Barbados,Dengue,2016,52,1,52,1433,1433
+BRB,Barbados,Dengue,2017,52,1,52,398,398
+BRB,Barbados,Dengue,2018,52,1,52,67,67
+BRB,Barbados,Dengue,2019,49,4,52,44,44
+BRB,Barbados,Dengue,2020,53,1,53,301,301
+BRB,Barbados,Dengue,2021,8,12,19,133,133
+BRB,Barbados,Dengue,2022,52,1,52,325,325
+BRB,Barbados,Dengue,2023,12,1,12,81,81
+BRB,Barbados,Zika,2016,52,1,52,780,780
+BRB,Barbados,Zika,2017,52,1,52,29,29
+BRB,Barbados,Zika,2018,52,1,52,14,14
+BRB,Barbados,Zika,2020,53,1,53,42,42
+BRB,Barbados,Zika,2022,52,1,52,0,0
+BRB,Barbados,Zika,2023,12,1,12,0,0
+CAN,Canada,Chikungunya,2013,1,52,52,0,0
+CAN,Canada,Chikungunya,2014,12,5,53,0,0
+CAN,Canada,Chikungunya,2015,12,4,52,0,0
+CAN,Canada,Chikungunya,2016,12,4,52,0,0
+CAN,Canada,Chikungunya,2018,1,52,52,0,0
+CAN,Canada,Chikungunya,2019,52,1,52,0,0
+CAN,Canada,Chikungunya,2020,53,1,53,0,0
+CAN,Canada,Chikungunya,2021,52,1,52,0,0
+CAN,Canada,Chikungunya,2022,52,1,52,0,0
+CAN,Canada,Chikungunya,2023,12,1,12,0,0
+CAN,Canada,Dengue,2014,53,1,53,0,0
+CAN,Canada,Dengue,2015,52,1,52,0,0
+CAN,Canada,Dengue,2016,52,1,52,0,0
+CAN,Canada,Dengue,2017,52,1,52,0,0
+CAN,Canada,Dengue,2018,52,1,52,0,0
+CAN,Canada,Dengue,2019,52,1,52,0,0
+CAN,Canada,Dengue,2020,53,1,53,0,0
+CAN,Canada,Dengue,2021,52,1,52,0,0
+CAN,Canada,Dengue,2022,52,1,52,0,0
+CAN,Canada,Dengue,2023,12,1,12,0,0
+CAN,Canada,Zika,2016,52,1,52,0,0
+CAN,Canada,Zika,2017,52,1,52,74,74
+CAN,Canada,Zika,2018,52,1,52,0,0
+CAN,Canada,Zika,2019,52,1,52,0,0
+CAN,Canada,Zika,2020,53,1,53,0,0
+CAN,Canada,Zika,2021,52,1,52,0,0
+CAN,Canada,Zika,2022,52,1,52,0,0
+CAN,Canada,Zika,2023,12,1,12,0,0
+CHL,Chile,Chikungunya,2013,1,52,52,0,0
+CHL,Chile,Chikungunya,2014,12,5,53,193,193
+CHL,Chile,Chikungunya,2015,12,4,52,74,74
+CHL,Chile,Chikungunya,2016,12,4,52,0,0
+CHL,Chile,Chikungunya,2018,52,1,52,0,0
+CHL,Chile,Chikungunya,2019,52,1,52,0,0
+CHL,Chile,Chikungunya,2020,53,1,53,0,0
+CHL,Chile,Chikungunya,2021,52,1,52,0,0
+CHL,Chile,Chikungunya,2022,52,1,52,0,0
+CHL,Chile,Chikungunya,2023,12,1,12,0,0
+CHL,Chile,Dengue,2014,12,42,53,30,30
+CHL,Chile,Dengue,2015,47,6,52,40,40
+CHL,Chile,Dengue,2016,42,8,51,43,43
+CHL,Chile,Dengue,2017,34,19,52,10,10
+CHL,Chile,Dengue,2018,52,1,52,18,18
+CHL,Chile,Dengue,2019,52,1,52,29,29
+CHL,Chile,Dengue,2020,53,1,53,9,9
+CHL,Chile,Dengue,2021,52,1,52,0,0
+CHL,Chile,Dengue,2022,52,1,52,0,0
+CHL,Chile,Dengue,2023,12,1,12,0,0
+CHL,Chile,Zika,2016,52,1,52,0,0
+CHL,Chile,Zika,2018,52,1,52,0,0
+CHL,Chile,Zika,2019,52,1,52,0,0
+CHL,Chile,Zika,2020,53,1,53,0,0
+CHL,Chile,Zika,2021,52,1,52,0,0
+CHL,Chile,Zika,2022,52,1,52,0,0
+CHL,Chile,Zika,2023,12,1,12,0,0
+COL,Colombia,Chikungunya,2013,1,52,52,0,0
+COL,Colombia,Chikungunya,2014,12,5,53,0,0
+COL,Colombia,Chikungunya,2015,12,4,52,275907,275907
+COL,Colombia,Chikungunya,2016,9,4,52,17779,17779
+COL,Colombia,Chikungunya,2017,12,4,52,1145,1145
+COL,Colombia,Chikungunya,2018,1,52,52,663,663
+COL,Colombia,Chikungunya,2019,51,1,52,535,535
+COL,Colombia,Chikungunya,2020,45,1,51,162,162
+COL,Colombia,Chikungunya,2021,33,1,52,70,70
+COL,Colombia,Chikungunya,2022,36,1,50,101,101
+COL,Colombia,Chikungunya,2023,11,1,12,14,14
+COL,Colombia,Dengue,2014,53,1,53,107975,107975
+COL,Colombia,Dengue,2015,52,1,52,96444,96444
+COL,Colombia,Dengue,2016,52,1,52,101016,101016
+COL,Colombia,Dengue,2017,52,1,52,25284,25284
+COL,Colombia,Dengue,2018,52,1,52,44825,44825
+COL,Colombia,Dengue,2019,52,1,52,127553,127553
+COL,Colombia,Dengue,2020,53,1,53,78979,78979
+COL,Colombia,Dengue,2021,52,1,52,53334,53334
+COL,Colombia,Dengue,2022,52,1,52,69497,69497
+COL,Colombia,Dengue,2023,12,1,12,22785,22785
+COL,Colombia,Zika,2016,52,1,52,91711,91711
+COL,Colombia,Zika,2017,52,1,52,1498,1498
+COL,Colombia,Zika,2018,49,1,52,857,857
+COL,Colombia,Zika,2019,52,1,52,429,429
+COL,Colombia,Zika,2020,40,1,45,167,167
+COL,Colombia,Zika,2021,35,1,45,97,97
+COL,Colombia,Zika,2022,36,1,47,141,141
+COL,Colombia,Zika,2023,11,1,12,76,76
+CRI,Costa Rica,Chikungunya,2013,1,52,52,0,0
+CRI,Costa Rica,Chikungunya,2014,12,5,53,74566,74566
+CRI,Costa Rica,Chikungunya,2015,12,4,52,102644,102644
+CRI,Costa Rica,Chikungunya,2016,12,4,52,3989,3989
+CRI,Costa Rica,Chikungunya,2017,12,4,52,458,458
+CRI,Costa Rica,Chikungunya,2018,52,1,52,146,146
+CRI,Costa Rica,Chikungunya,2019,52,1,52,145,145
+CRI,Costa Rica,Chikungunya,2020,53,1,53,51,51
+CRI,Costa Rica,Chikungunya,2021,52,1,52,34,34
+CRI,Costa Rica,Chikungunya,2022,52,1,52,23,23
+CRI,Costa Rica,Chikungunya,2023,12,1,12,3,3
+CRI,Costa Rica,Dengue,2014,53,1,53,11140,11140
+CRI,Costa Rica,Dengue,2015,52,1,52,17394,17394
+CRI,Costa Rica,Dengue,2016,52,1,52,23319,23319
+CRI,Costa Rica,Dengue,2017,52,1,52,5561,5561
+CRI,Costa Rica,Dengue,2018,52,1,52,2735,2735
+CRI,Costa Rica,Dengue,2019,52,1,52,9400,9400
+CRI,Costa Rica,Dengue,2020,53,1,53,10056,10056
+CRI,Costa Rica,Dengue,2021,52,1,52,5174,5174
+CRI,Costa Rica,Dengue,2022,52,1,52,7485,7485
+CRI,Costa Rica,Dengue,2023,12,1,12,867,867
+CRI,Costa Rica,Zika,2016,43,10,52,7556,7556
+CRI,Costa Rica,Zika,2017,52,1,52,2414,2414
+CRI,Costa Rica,Zika,2018,52,1,52,431,431
+CRI,Costa Rica,Zika,2019,52,1,52,220,220
+CRI,Costa Rica,Zika,2020,53,1,53,108,108
+CRI,Costa Rica,Zika,2021,52,1,52,55,55
+CRI,Costa Rica,Zika,2022,52,1,52,47,47
+CRI,Costa Rica,Zika,2023,12,1,12,3,3
+CUB,Cuba,Chikungunya,2013,1,52,52,0,0
+CUB,Cuba,Chikungunya,2014,12,5,53,1,1
+CUB,Cuba,Chikungunya,2015,12,4,52,226,226
+CUB,Cuba,Chikungunya,2016,11,4,48,0,0
+CUB,Cuba,Chikungunya,2018,52,1,52,0,0
+CUB,Cuba,Chikungunya,2019,52,1,52,0,0
+CUB,Cuba,Dengue,2014,1,53,53,2522,2522
+CUB,Cuba,Dengue,2015,2,51,52,1691,1691
+CUB,Cuba,Dengue,2016,42,11,52,1836,1836
+CUB,Cuba,Dengue,2017,28,25,52,1248,1248
+CUB,Cuba,Dengue,2018,27,26,52,2128,2128
+CUB,Cuba,Dengue,2019,27,26,52,3259,3259
+CUB,Cuba,Dengue,2020,28,26,53,1418,1418
+CUB,Cuba,Dengue,2022,33,20,52,3036,3036
+CUB,Cuba,Zika,2016,52,1,52,245,245
+CUB,Cuba,Zika,2017,1,52,52,1384,1384
+CUB,Cuba,Zika,2018,1,52,52,873,873
+CUB,Cuba,Zika,2019,8,45,52,131,131
+DMA,Dominica,Chikungunya,2013,1,52,52,0,0
+DMA,Dominica,Chikungunya,2014,12,5,53,3761,3761
+DMA,Dominica,Chikungunya,2015,12,4,52,10,10
+DMA,Dominica,Chikungunya,2016,12,4,52,271,271
+DMA,Dominica,Dengue,2014,53,1,53,189,189
+DMA,Dominica,Dengue,2015,52,1,52,38,38
+DMA,Dominica,Dengue,2016,52,1,52,351,351
+DMA,Dominica,Dengue,2017,52,1,52,33,33
+DMA,Dominica,Dengue,2018,43,10,52,45,45
+DMA,Dominica,Dengue,2019,47,6,52,1066,1066
+DMA,Dominica,Dengue,2020,45,3,53,88,88
+DMA,Dominica,Dengue,2021,45,8,52,65,65
+DMA,Dominica,Dengue,2022,49,4,52,28,28
+DMA,Dominica,Zika,2016,52,1,52,1233,1233
+DMA,Dominica,Zika,2017,52,1,52,0,0
+DOM,Dominican Republic,Chikungunya,2013,1,52,52,0,0
+DOM,Dominican Republic,Chikungunya,2014,12,5,53,524381,524381
+DOM,Dominican Republic,Chikungunya,2015,12,4,52,14869,14869
+DOM,Dominican Republic,Chikungunya,2016,12,4,52,112,112
+DOM,Dominican Republic,Dengue,2014,53,1,53,6274,6274
+DOM,Dominican Republic,Dengue,2015,52,1,52,17048,17048
+DOM,Dominican Republic,Dengue,2016,51,1,52,6645,6645
+DOM,Dominican Republic,Dengue,2017,52,1,52,1363,1363
+DOM,Dominican Republic,Dengue,2018,52,1,52,1558,1558
+DOM,Dominican Republic,Dengue,2019,52,1,52,20183,20183
+DOM,Dominican Republic,Dengue,2020,53,1,53,3964,3964
+DOM,Dominican Republic,Dengue,2021,52,1,52,3746,3746
+DOM,Dominican Republic,Dengue,2022,52,1,52,10784,10784
+DOM,Dominican Republic,Dengue,2023,12,1,12,879,879
+DOM,Dominican Republic,Zika,2016,52,1,52,5575,5575
+DOM,Dominican Republic,Zika,2017,52,1,52,9,9
+DOM,Dominican Republic,Zika,2019,52,1,52,0,0
+ECU,Ecuador,Chikungunya,2013,1,52,52,0,0
+ECU,Ecuador,Chikungunya,2014,12,5,53,3,3
+ECU,Ecuador,Chikungunya,2015,12,4,52,29007,29007
+ECU,Ecuador,Chikungunya,2016,6,4,48,1195,1195
+ECU,Ecuador,Chikungunya,2017,10,8,52,196,196
+ECU,Ecuador,Chikungunya,2018,52,1,52,8,8
+ECU,Ecuador,Chikungunya,2019,52,1,52,2,2
+ECU,Ecuador,Chikungunya,2020,53,1,53,1,1
+ECU,Ecuador,Chikungunya,2021,52,1,52,0,0
+ECU,Ecuador,Chikungunya,2022,52,1,52,0,0
+ECU,Ecuador,Chikungunya,2023,12,1,12,0,0
+ECU,Ecuador,Dengue,2014,53,1,53,15531,15531
+ECU,Ecuador,Dengue,2015,52,1,52,42499,42499
+ECU,Ecuador,Dengue,2016,52,1,52,13612,13612
+ECU,Ecuador,Dengue,2017,52,1,52,11387,11387
+ECU,Ecuador,Dengue,2018,52,1,52,3099,3099
+ECU,Ecuador,Dengue,2019,52,1,52,8416,8416
+ECU,Ecuador,Dengue,2020,53,1,53,16570,16570
+ECU,Ecuador,Dengue,2021,52,1,52,20592,20592
+ECU,Ecuador,Dengue,2022,52,1,52,16017,16017
+ECU,Ecuador,Dengue,2023,12,1,12,3577,3577
+ECU,Ecuador,Zika,2016,52,1,52,3547,3547
+ECU,Ecuador,Zika,2017,52,1,52,3183,3183
+ECU,Ecuador,Zika,2018,39,14,52,4,4
+ECU,Ecuador,Zika,2019,52,1,52,0,0
+ECU,Ecuador,Zika,2020,53,1,53,0,0
+ECU,Ecuador,Zika,2021,52,1,52,0,0
+ECU,Ecuador,Zika,2022,52,1,52,0,0
+ECU,Ecuador,Zika,2023,12,1,12,0,0
+GLP,Guadeloupe,Chikungunya,2013,1,52,52,3,3
+GLP,Guadeloupe,Chikungunya,2014,12,5,53,135383,135383
+GLP,Guadeloupe,Chikungunya,2015,12,4,52,7946,7946
+GLP,Guadeloupe,Chikungunya,2016,12,4,52,34,34
+GLP,Guadeloupe,Chikungunya,2017,7,22,52,56,56
+GLP,Guadeloupe,Chikungunya,2022,52,1,52,0,0
+GLP,Guadeloupe,Dengue,2014,47,7,53,1397,1397
+GLP,Guadeloupe,Dengue,2015,52,1,52,201,201
+GLP,Guadeloupe,Dengue,2016,52,1,52,177,177
+GLP,Guadeloupe,Dengue,2017,52,1,52,540,540
+GLP,Guadeloupe,Dengue,2018,52,1,52,438,438
+GLP,Guadeloupe,Dengue,2019,52,1,52,3230,3230
+GLP,Guadeloupe,Dengue,2020,53,1,53,19407,19407
+GLP,Guadeloupe,Dengue,2021,52,1,52,540,540
+GLP,Guadeloupe,Dengue,2022,26,27,52,790,790
+GLP,Guadeloupe,Dengue,2023,12,1,12,810,810
+GLP,Guadeloupe,Zika,2016,43,10,52,32278,32278
+GLP,Guadeloupe,Zika,2018,46,7,52,0,0
+GLP,Guadeloupe,Zika,2022,52,1,52,0,0
+GRD,Grenada,Chikungunya,2013,1,52,52,0,0
+GRD,Grenada,Chikungunya,2014,12,5,53,14070,14070
+GRD,Grenada,Chikungunya,2015,12,4,52,5078,5078
+GRD,Grenada,Chikungunya,2016,12,4,52,103,103
+GRD,Grenada,Dengue,2014,30,24,53,39,39
+GRD,Grenada,Dengue,2015,33,20,52,25,25
+GRD,Grenada,Dengue,2016,49,4,52,151,151
+GRD,Grenada,Dengue,2017,45,8,52,239,239
+GRD,Grenada,Dengue,2018,37,16,52,463,463
+GRD,Grenada,Dengue,2019,52,1,52,106,106
+GRD,Grenada,Dengue,2020,53,1,53,253,253
+GRD,Grenada,Dengue,2021,49,4,52,230,230
+GRD,Grenada,Dengue,2022,52,1,52,286,286
+GRD,Grenada,Dengue,2023,12,1,12,35,35
+GRD,Grenada,Zika,2016,51,2,52,447,447
+GRD,Grenada,Zika,2017,52,1,52,7,7
+GRD,Grenada,Zika,2019,52,1,52,0,0
+GRD,Grenada,Zika,2020,53,1,53,0,0
+GRD,Grenada,Zika,2022,52,1,52,0,0
+GRD,Grenada,Zika,2023,12,1,12,0,0
+GTM,Guatemala,Chikungunya,2013,1,52,52,0,0
+GTM,Guatemala,Chikungunya,2014,12,5,53,3096,3096
+GTM,Guatemala,Chikungunya,2015,12,4,52,28882,28882
+GTM,Guatemala,Chikungunya,2016,11,4,52,8284,8284
+GTM,Guatemala,Chikungunya,2017,8,17,52,266,266
+GTM,Guatemala,Chikungunya,2018,1,52,52,243,243
+GTM,Guatemala,Chikungunya,2019,52,1,52,342,342
+GTM,Guatemala,Chikungunya,2020,53,1,53,819,819
+GTM,Guatemala,Chikungunya,2021,52,1,52,1951,1951
+GTM,Guatemala,Chikungunya,2022,52,1,52,2086,2086
+GTM,Guatemala,Chikungunya,2023,12,1,12,199,199
+GTM,Guatemala,Dengue,2014,53,1,53,19797,19797
+GTM,Guatemala,Dengue,2015,50,2,52,18058,18058
+GTM,Guatemala,Dengue,2016,52,1,52,8844,8844
+GTM,Guatemala,Dengue,2017,51,1,52,4214,4214
+GTM,Guatemala,Dengue,2018,52,1,52,6830,6830
+GTM,Guatemala,Dengue,2019,52,1,52,50432,50432
+GTM,Guatemala,Dengue,2020,53,1,53,5983,5983
+GTM,Guatemala,Dengue,2021,52,1,52,2352,2352
+GTM,Guatemala,Dengue,2022,52,1,52,8407,8407
+GTM,Guatemala,Dengue,2023,12,1,12,1729,1729
+GTM,Guatemala,Zika,2016,52,1,52,4062,4062
+GTM,Guatemala,Zika,2017,52,1,52,703,703
+GTM,Guatemala,Zika,2018,52,1,52,2300,2300
+GTM,Guatemala,Zika,2019,52,1,52,338,338
+GTM,Guatemala,Zika,2020,53,1,53,904,904
+GTM,Guatemala,Zika,2021,52,1,52,1902,1902
+GTM,Guatemala,Zika,2022,52,1,52,1815,1815
+GTM,Guatemala,Zika,2023,12,1,12,112,112
+GUF,French Guiana,Chikungunya,2013,1,52,52,0,0
+GUF,French Guiana,Chikungunya,2014,12,5,53,81627,81627
+GUF,French Guiana,Chikungunya,2015,12,4,52,3331,3331
+GUF,French Guiana,Chikungunya,2016,12,4,52,823,823
+GUF,French Guiana,Chikungunya,2017,8,22,52,295,295
+GUF,French Guiana,Chikungunya,2018,45,8,52,140,140
+GUF,French Guiana,Dengue,2014,50,4,53,1180,1180
+GUF,French Guiana,Dengue,2015,46,7,52,2603,2603
+GUF,French Guiana,Dengue,2016,38,1,38,2035,2035
+GUF,French Guiana,Dengue,2017,36,17,52,625,625
+GUF,French Guiana,Dengue,2018,45,8,52,240,240
+GUF,French Guiana,Dengue,2019,52,1,52,250,250
+GUF,French Guiana,Dengue,2020,53,1,53,8759,8759
+GUF,French Guiana,Dengue,2021,52,1,52,1756,1756
+GUF,French Guiana,Zika,2016,43,10,52,10790,10790
+GUF,French Guiana,Zika,2018,45,8,52,50,50
+GUY,Guyana,Chikungunya,2013,1,52,52,0,0
+GUY,Guyana,Chikungunya,2014,12,5,53,22057,22057
+GUY,Guyana,Chikungunya,2015,12,4,52,5484,5484
+GUY,Guyana,Chikungunya,2016,12,4,52,149,149
+GUY,Guyana,Dengue,2014,26,28,53,863,863
+GUY,Guyana,Dengue,2015,30,23,52,388,388
+GUY,Guyana,Dengue,2016,49,4,52,303,303
+GUY,Guyana,Dengue,2017,16,34,49,5,5
+GUY,Guyana,Dengue,2018,43,10,52,286,286
+GUY,Guyana,Dengue,2019,49,4,52,230,230
+GUY,Guyana,Dengue,2020,34,4,53,403,403
+GUY,Guyana,Dengue,2021,33,20,52,129,129
+GUY,Guyana,Dengue,2022,37,16,52,382,382
+GUY,Guyana,Dengue,2023,7,6,12,5,5
+GUY,Guyana,Zika,2016,43,10,52,33,33
+HND,Honduras,Chikungunya,2013,1,52,52,0,0
+HND,Honduras,Chikungunya,2014,12,5,53,76,76
+HND,Honduras,Chikungunya,2015,12,4,52,76791,76791
+HND,Honduras,Chikungunya,2016,10,4,48,17692,17692
+HND,Honduras,Chikungunya,2018,1,52,52,185,185
+HND,Honduras,Chikungunya,2019,52,1,52,219,219
+HND,Honduras,Chikungunya,2020,53,1,53,55,55
+HND,Honduras,Chikungunya,2021,52,1,52,31,31
+HND,Honduras,Chikungunya,2022,52,1,52,44,44
+HND,Honduras,Chikungunya,2023,12,1,12,0,0
+HND,Honduras,Dengue,2014,52,1,52,42902,42902
+HND,Honduras,Dengue,2015,52,1,52,44834,44834
+HND,Honduras,Dengue,2016,50,1,52,22961,22961
+HND,Honduras,Dengue,2017,52,1,52,5217,5217
+HND,Honduras,Dengue,2018,52,1,52,7942,7942
+HND,Honduras,Dengue,2019,52,1,52,132143,132143
+HND,Honduras,Dengue,2020,53,1,53,25180,25180
+HND,Honduras,Dengue,2021,52,1,52,19753,19753
+HND,Honduras,Dengue,2022,52,1,52,25337,25337
+HND,Honduras,Dengue,2023,12,1,12,2343,2343
+HND,Honduras,Zika,2016,52,1,52,31468,31468
+HND,Honduras,Zika,2017,52,1,52,120,120
+HND,Honduras,Zika,2018,52,1,52,350,350
+HND,Honduras,Zika,2019,52,1,52,240,240
+HND,Honduras,Zika,2020,53,1,53,24,24
+HND,Honduras,Zika,2021,52,1,52,11,11
+HND,Honduras,Zika,2022,52,1,52,38,38
+HND,Honduras,Zika,2023,12,1,12,5,5
+HTI,Haiti,Chikungunya,2013,1,52,52,0,0
+HTI,Haiti,Chikungunya,2014,12,5,53,64709,64709
+HTI,Haiti,Chikungunya,2015,12,4,52,0,0
+HTI,Haiti,Chikungunya,2016,12,4,52,3,3
+HTI,Haiti,Chikungunya,2018,52,1,52,54,54
+HTI,Haiti,Chikungunya,2019,21,32,52,8,8
+HTI,Haiti,Chikungunya,2020,53,1,53,0,0
+HTI,Haiti,Chikungunya,2021,52,1,52,0,0
+HTI,Haiti,Dengue,2015,31,22,52,130,130
+HTI,Haiti,Dengue,2018,52,1,52,90,90
+HTI,Haiti,Dengue,2019,52,1,52,93,93
+HTI,Haiti,Dengue,2020,53,1,53,29,29
+HTI,Haiti,Dengue,2021,52,1,52,31,31
+HTI,Haiti,Dengue,2022,40,13,52,3316,3316
+HTI,Haiti,Zika,2016,52,1,52,3065,3065
+HTI,Haiti,Zika,2018,52,1,52,121,121
+HTI,Haiti,Zika,2019,21,32,52,4,4
+HTI,Haiti,Zika,2020,53,1,53,0,0
+HTI,Haiti,Zika,2021,52,1,52,0,0
+JAM,Jamaica,Chikungunya,2013,1,52,52,0,0
+JAM,Jamaica,Chikungunya,2014,12,5,53,4081,4081
+JAM,Jamaica,Chikungunya,2015,12,4,52,2872,2872
+JAM,Jamaica,Chikungunya,2016,12,4,52,205,205
+JAM,Jamaica,Chikungunya,2017,1,8,8,0,0
+JAM,Jamaica,Chikungunya,2018,1,52,52,10,10
+JAM,Jamaica,Chikungunya,2019,52,1,52,7,7
+JAM,Jamaica,Chikungunya,2020,53,1,53,0,0
+JAM,Jamaica,Chikungunya,2021,52,1,52,0,0
+JAM,Jamaica,Chikungunya,2022,52,1,52,0,0
+JAM,Jamaica,Chikungunya,2023,12,1,12,0,0
+JAM,Jamaica,Dengue,2014,53,1,53,880,880
+JAM,Jamaica,Dengue,2015,49,4,52,88,88
+JAM,Jamaica,Dengue,2016,52,1,52,2297,2297
+JAM,Jamaica,Dengue,2017,37,1,52,215,215
+JAM,Jamaica,Dengue,2018,52,1,52,986,986
+JAM,Jamaica,Dengue,2019,52,1,52,7555,7555
+JAM,Jamaica,Dengue,2020,53,1,53,824,824
+JAM,Jamaica,Dengue,2021,50,3,52,60,60
+JAM,Jamaica,Dengue,2022,52,1,52,100,100
+JAM,Jamaica,Dengue,2023,12,1,12,22,22
+JAM,Jamaica,Zika,2016,52,1,52,6974,6974
+JAM,Jamaica,Zika,2017,52,1,52,157,157
+JAM,Jamaica,Zika,2018,52,1,52,1,1
+JAM,Jamaica,Zika,2019,52,1,52,0,0
+JAM,Jamaica,Zika,2020,53,1,53,0,0
+JAM,Jamaica,Zika,2021,52,1,52,0,0
+JAM,Jamaica,Zika,2022,52,1,52,0,0
+JAM,Jamaica,Zika,2023,12,1,12,0,0
+KNA,Saint Kitts and Nevis,Chikungunya,2013,1,52,52,0,0
+KNA,Saint Kitts and Nevis,Chikungunya,2014,12,5,53,1457,1457
+KNA,Saint Kitts and Nevis,Chikungunya,2015,12,4,52,299,299
+KNA,Saint Kitts and Nevis,Chikungunya,2016,12,4,52,28,28
+KNA,Saint Kitts and Nevis,Chikungunya,2018,52,1,52,2,2
+KNA,Saint Kitts and Nevis,Dengue,2014,26,28,53,75,75
+KNA,Saint Kitts and Nevis,Dengue,2015,48,5,52,5,5
+KNA,Saint Kitts and Nevis,Dengue,2016,35,18,52,136,136
+KNA,Saint Kitts and Nevis,Dengue,2017,29,24,52,10,10
+KNA,Saint Kitts and Nevis,Dengue,2018,52,1,52,6,6
+KNA,Saint Kitts and Nevis,Dengue,2019,52,1,52,46,46
+KNA,Saint Kitts and Nevis,Dengue,2020,27,5,31,21,21
+KNA,Saint Kitts and Nevis,Dengue,2021,52,1,52,0,0
+KNA,Saint Kitts and Nevis,Dengue,2022,49,4,52,1,1
+KNA,Saint Kitts and Nevis,Dengue,2023,12,1,12,1,1
+KNA,Saint Kitts and Nevis,Zika,2016,52,1,52,583,583
+KNA,Saint Kitts and Nevis,Zika,2017,52,1,52,4,4
+KNA,Saint Kitts and Nevis,Zika,2018,52,1,52,3,3
+LCA,Saint Lucia,Chikungunya,2013,1,52,52,0,0
+LCA,Saint Lucia,Chikungunya,2014,12,5,53,73707,73707
+LCA,Saint Lucia,Chikungunya,2015,12,4,52,0,0
+LCA,Saint Lucia,Chikungunya,2016,12,4,52,114,114
+LCA,Saint Lucia,Chikungunya,2018,1,52,52,2,2
+LCA,Saint Lucia,Chikungunya,2019,52,1,52,0,0
+LCA,Saint Lucia,Chikungunya,2020,53,1,53,0,0
+LCA,Saint Lucia,Chikungunya,2021,52,1,52,1,1
+LCA,Saint Lucia,Chikungunya,2022,52,1,52,0,0
+LCA,Saint Lucia,Chikungunya,2023,12,1,12,0,0
+LCA,Saint Lucia,Dengue,2014,30,24,53,167,167
+LCA,Saint Lucia,Dengue,2015,42,11,52,25,25
+LCA,Saint Lucia,Dengue,2016,37,16,52,196,196
+LCA,Saint Lucia,Dengue,2017,52,1,52,66,66
+LCA,Saint Lucia,Dengue,2018,52,1,52,90,90
+LCA,Saint Lucia,Dengue,2019,52,1,52,20,20
+LCA,Saint Lucia,Dengue,2020,53,1,53,1318,1318
+LCA,Saint Lucia,Dengue,2021,52,1,52,39,39
+LCA,Saint Lucia,Dengue,2022,52,1,52,15,15
+LCA,Saint Lucia,Dengue,2023,12,1,12,3,3
+LCA,Saint Lucia,Zika,2016,52,1,52,332,332
+LCA,Saint Lucia,Zika,2017,52,1,52,0,0
+LCA,Saint Lucia,Zika,2018,52,1,52,0,0
+LCA,Saint Lucia,Zika,2019,52,1,52,0,0
+LCA,Saint Lucia,Zika,2020,53,1,53,0,0
+LCA,Saint Lucia,Zika,2021,52,1,52,0,0
+LCA,Saint Lucia,Zika,2022,52,1,52,0,0
+LCA,Saint Lucia,Zika,2023,12,1,12,0,0
+MEX,Mexico,Chikungunya,2013,1,52,52,0,0
+MEX,Mexico,Chikungunya,2014,12,5,53,73,73
+MEX,Mexico,Chikungunya,2015,12,4,52,11286,11286
+MEX,Mexico,Chikungunya,2016,8,4,52,556,556
+MEX,Mexico,Chikungunya,2017,12,4,52,56,56
+MEX,Mexico,Chikungunya,2018,1,52,52,39,39
+MEX,Mexico,Chikungunya,2019,52,1,52,9,9
+MEX,Mexico,Chikungunya,2020,53,1,53,7,7
+MEX,Mexico,Chikungunya,2021,52,1,52,4,4
+MEX,Mexico,Chikungunya,2022,52,1,52,4,4
+MEX,Mexico,Chikungunya,2023,12,1,12,0,0
+MEX,Mexico,Dengue,2014,53,1,53,124943,124943
+MEX,Mexico,Dengue,2015,52,1,52,219593,219593
+MEX,Mexico,Dengue,2016,52,1,52,130069,130069
+MEX,Mexico,Dengue,2017,52,1,52,89893,89893
+MEX,Mexico,Dengue,2018,52,1,52,78621,78621
+MEX,Mexico,Dengue,2019,52,1,52,268458,268458
+MEX,Mexico,Dengue,2020,53,1,53,120639,120639
+MEX,Mexico,Dengue,2021,52,1,52,36742,36742
+MEX,Mexico,Dengue,2022,52,1,52,59918,59918
+MEX,Mexico,Dengue,2023,12,1,12,10227,10227
+MEX,Mexico,Zika,2016,52,1,52,8508,8508
+MEX,Mexico,Zika,2017,52,1,52,3260,3260
+MEX,Mexico,Zika,2018,52,1,52,877,877
+MEX,Mexico,Zika,2019,52,1,52,138,138
+MEX,Mexico,Zika,2020,53,1,53,20,20
+MEX,Mexico,Zika,2021,52,1,52,35,35
+MEX,Mexico,Zika,2022,52,1,52,12,12
+MEX,Mexico,Zika,2023,12,1,12,0,0
+MTQ,Martinique,Chikungunya,2013,1,52,52,8,8
+MTQ,Martinique,Chikungunya,2014,12,5,53,22,22
+MTQ,Martinique,Chikungunya,2015,12,4,52,341,341
+MTQ,Martinique,Chikungunya,2016,12,4,52,0,0
+MTQ,Martinique,Chikungunya,2017,8,22,52,54,54
+MTQ,Martinique,Chikungunya,2022,52,1,52,0,0
+MTQ,Martinique,Dengue,2014,50,4,53,1680,1680
+MTQ,Martinique,Dengue,2015,6,2,52,207,207
+MTQ,Martinique,Dengue,2016,38,1,38,432,432
+MTQ,Martinique,Dengue,2017,50,1,52,113,113
+MTQ,Martinique,Dengue,2018,52,1,52,73,73
+MTQ,Martinique,Dengue,2019,47,6,52,1530,1530
+MTQ,Martinique,Dengue,2020,53,1,53,32398,32398
+MTQ,Martinique,Dengue,2021,52,1,52,1073,1073
+MTQ,Martinique,Dengue,2022,26,27,52,360,360
+MTQ,Martinique,Dengue,2023,12,1,12,665,665
+MTQ,Martinique,Zika,2016,43,10,52,37665,37665
+MTQ,Martinique,Zika,2018,46,7,52,0,0
+MTQ,Martinique,Zika,2022,52,1,52,0,0
+NIC,Nicaragua,Chikungunya,2013,1,52,52,0,0
+NIC,Nicaragua,Chikungunya,2014,12,5,53,1,1
+NIC,Nicaragua,Chikungunya,2015,12,4,52,55903,55903
+NIC,Nicaragua,Chikungunya,2016,11,4,48,22286,22286
+NIC,Nicaragua,Chikungunya,2017,10,13,52,733,733
+NIC,Nicaragua,Chikungunya,2019,52,1,52,181,181
+NIC,Nicaragua,Chikungunya,2020,53,1,53,17,17
+NIC,Nicaragua,Chikungunya,2021,52,1,52,12,12
+NIC,Nicaragua,Chikungunya,2022,52,1,52,4,4
+NIC,Nicaragua,Chikungunya,2023,12,1,12,3,3
+NIC,Nicaragua,Dengue,2014,53,1,53,35425,35425
+NIC,Nicaragua,Dengue,2015,52,1,52,49326,49326
+NIC,Nicaragua,Dengue,2016,52,1,52,88463,88463
+NIC,Nicaragua,Dengue,2017,52,1,52,64712,64712
+NIC,Nicaragua,Dengue,2018,52,1,52,58746,58746
+NIC,Nicaragua,Dengue,2019,52,1,52,186173,186173
+NIC,Nicaragua,Dengue,2020,53,1,53,53953,53953
+NIC,Nicaragua,Dengue,2021,52,1,52,36741,36741
+NIC,Nicaragua,Dengue,2022,52,1,52,97541,97541
+NIC,Nicaragua,Dengue,2023,12,1,12,23693,23693
+NIC,Nicaragua,Zika,2016,52,1,52,608,608
+NIC,Nicaragua,Zika,2017,52,1,52,757,757
+NIC,Nicaragua,Zika,2018,52,1,52,177,177
+NIC,Nicaragua,Zika,2019,52,1,52,160,160
+NIC,Nicaragua,Zika,2020,53,1,53,17,17
+NIC,Nicaragua,Zika,2021,52,1,52,3,3
+NIC,Nicaragua,Zika,2022,52,1,52,4,4
+NIC,Nicaragua,Zika,2023,12,1,12,0,0
+PAN,Panama,Chikungunya,2013,1,52,52,0,0
+PAN,Panama,Chikungunya,2014,12,5,53,0,0
+PAN,Panama,Chikungunya,2015,12,4,52,154,154
+PAN,Panama,Chikungunya,2016,11,4,52,11,11
+PAN,Panama,Chikungunya,2017,10,13,52,2493,2493
+PAN,Panama,Chikungunya,2018,52,1,52,2604,2604
+PAN,Panama,Chikungunya,2019,52,1,52,20,20
+PAN,Panama,Chikungunya,2022,13,40,52,2,2
+PAN,Panama,Dengue,2014,48,6,53,5517,5517
+PAN,Panama,Dengue,2015,46,7,52,3347,3347
+PAN,Panama,Dengue,2016,51,2,52,7884,7884
+PAN,Panama,Dengue,2017,52,1,52,9077,9077
+PAN,Panama,Dengue,2018,52,1,52,6908,6908
+PAN,Panama,Dengue,2019,52,1,52,9448,9448
+PAN,Panama,Dengue,2020,53,1,53,3939,3939
+PAN,Panama,Dengue,2021,52,1,52,2953,2953
+PAN,Panama,Dengue,2022,52,1,52,11172,11172
+PAN,Panama,Dengue,2023,12,1,12,1862,1862
+PAN,Panama,Zika,2016,52,1,52,3893,3893
+PAN,Panama,Zika,2017,52,1,52,1891,1891
+PAN,Panama,Zika,2018,52,1,52,2752,2752
+PAN,Panama,Zika,2019,52,1,52,7,7
+PAN,Panama,Zika,2022,13,40,52,3,3
+PER,Peru,Chikungunya,2013,1,52,52,0,0
+PER,Peru,Chikungunya,2014,12,5,53,24110,24110
+PER,Peru,Chikungunya,2015,12,4,52,6791,6791
+PER,Peru,Chikungunya,2016,12,4,52,398,398
+PER,Peru,Chikungunya,2017,12,4,52,1818,1818
+PER,Peru,Chikungunya,2018,1,52,52,341,341
+PER,Peru,Chikungunya,2019,26,1,47,149,149
+PER,Peru,Chikungunya,2020,53,1,53,138,138
+PER,Peru,Chikungunya,2021,52,1,52,475,475
+PER,Peru,Chikungunya,2022,52,1,52,595,595
+PER,Peru,Chikungunya,2023,12,1,12,130,130
+PER,Peru,Dengue,2014,52,1,53,19043,19043
+PER,Peru,Dengue,2015,50,1,51,39455,39455
+PER,Peru,Dengue,2016,51,1,52,31868,31868
+PER,Peru,Dengue,2017,52,1,52,76093,76093
+PER,Peru,Dengue,2018,36,1,52,6930,6930
+PER,Peru,Dengue,2019,49,1,52,17143,17143
+PER,Peru,Dengue,2020,53,1,53,56394,56394
+PER,Peru,Dengue,2021,52,1,52,49274,49274
+PER,Peru,Dengue,2022,52,1,52,72851,72851
+PER,Peru,Dengue,2023,12,1,12,30861,30861
+PER,Peru,Zika,2016,52,1,52,1669,1669
+PER,Peru,Zika,2017,52,1,52,5361,5361
+PER,Peru,Zika,2018,47,1,52,984,984
+PER,Peru,Zika,2019,35,1,50,2521,2521
+PER,Peru,Zika,2020,53,1,53,119,119
+PER,Peru,Zika,2021,52,1,52,28,28
+PER,Peru,Zika,2022,52,1,52,20,20
+PER,Peru,Zika,2023,12,1,12,8,8
+PRI,Puerto Rico,Chikungunya,2013,1,52,52,0,0
+PRI,Puerto Rico,Chikungunya,2014,12,5,53,1527,1527
+PRI,Puerto Rico,Chikungunya,2015,12,4,52,1639,1639
+PRI,Puerto Rico,Chikungunya,2016,12,4,52,199,199
+PRI,Puerto Rico,Chikungunya,2017,12,4,52,8,8
+PRI,Puerto Rico,Chikungunya,2018,52,1,52,0,0
+PRI,Puerto Rico,Chikungunya,2019,52,1,52,0,0
+PRI,Puerto Rico,Chikungunya,2020,53,1,53,0,0
+PRI,Puerto Rico,Chikungunya,2021,52,1,52,0,0
+PRI,Puerto Rico,Chikungunya,2022,52,1,52,0,0
+PRI,Puerto Rico,Chikungunya,2023,12,1,12,0,0
+PRI,Puerto Rico,Dengue,2014,53,1,53,8880,8880
+PRI,Puerto Rico,Dengue,2015,47,3,49,1880,1880
+PRI,Puerto Rico,Dengue,2016,49,3,52,168,168
+PRI,Puerto Rico,Dengue,2017,10,2,12,3,3
+PRI,Puerto Rico,Dengue,2018,52,1,52,0,0
+PRI,Puerto Rico,Dengue,2019,45,1,52,37,37
+PRI,Puerto Rico,Dengue,2020,53,1,53,914,914
+PRI,Puerto Rico,Dengue,2021,52,1,52,636,636
+PRI,Puerto Rico,Dengue,2022,52,1,52,1023,1023
+PRI,Puerto Rico,Dengue,2023,12,1,12,252,252
+PRI,Puerto Rico,Zika,2016,52,1,52,36861,36861
+PRI,Puerto Rico,Zika,2018,52,1,52,0,0
+PRI,Puerto Rico,Zika,2019,50,1,50,57,57
+PRI,Puerto Rico,Zika,2020,53,1,53,85,85
+PRI,Puerto Rico,Zika,2021,52,1,52,45,45
+PRI,Puerto Rico,Zika,2022,52,1,52,20,20
+PRI,Puerto Rico,Zika,2023,12,1,12,15,15
+PRY,Paraguay,Chikungunya,2013,1,52,52,0,0
+PRY,Paraguay,Chikungunya,2014,12,5,53,459,459
+PRY,Paraguay,Chikungunya,2015,12,4,52,4509,4509
+PRY,Paraguay,Chikungunya,2016,12,4,52,918,918
+PRY,Paraguay,Chikungunya,2017,10,8,52,77,77
+PRY,Paraguay,Chikungunya,2018,1,52,52,1237,1237
+PRY,Paraguay,Chikungunya,2019,52,1,52,52,52
+PRY,Paraguay,Chikungunya,2020,53,1,53,316,316
+PRY,Paraguay,Chikungunya,2021,30,3,51,311,311
+PRY,Paraguay,Chikungunya,2022,52,1,52,2443,2443
+PRY,Paraguay,Chikungunya,2023,12,1,12,117469,117469
+PRY,Paraguay,Dengue,2014,41,1,53,10014,10014
+PRY,Paraguay,Dengue,2015,33,1,52,68652,68652
+PRY,Paraguay,Dengue,2016,52,1,52,70215,70215
+PRY,Paraguay,Dengue,2017,36,1,52,1832,1832
+PRY,Paraguay,Dengue,2018,52,1,52,32359,32359
+PRY,Paraguay,Dengue,2019,51,1,52,11811,11811
+PRY,Paraguay,Dengue,2020,53,1,53,223782,223782
+PRY,Paraguay,Dengue,2021,52,1,52,16959,16959
+PRY,Paraguay,Dengue,2022,52,1,52,7428,7428
+PRY,Paraguay,Dengue,2023,12,1,12,1416,1416
+PRY,Paraguay,Zika,2016,52,1,52,30,30
+PRY,Paraguay,Zika,2017,52,1,52,84,84
+PRY,Paraguay,Zika,2018,52,1,52,145,145
+PRY,Paraguay,Zika,2019,52,1,52,2,2
+PRY,Paraguay,Zika,2020,53,1,53,593,593
+PRY,Paraguay,Zika,2021,46,1,52,483,483
+PRY,Paraguay,Zika,2022,52,1,52,1094,1094
+PRY,Paraguay,Zika,2023,12,1,12,0,0
+SLV,El Salvador,Chikungunya,2013,1,52,52,0,0
+SLV,El Salvador,Chikungunya,2014,12,5,53,877,877
+SLV,El Salvador,Chikungunya,2015,12,4,52,33022,33022
+SLV,El Salvador,Chikungunya,2016,11,4,52,8368,8368
+SLV,El Salvador,Chikungunya,2017,12,4,52,581,581
+SLV,El Salvador,Chikungunya,2018,3,50,52,388,388
+SLV,El Salvador,Chikungunya,2019,52,1,52,683,683
+SLV,El Salvador,Chikungunya,2020,53,1,53,122,122
+SLV,El Salvador,Chikungunya,2021,51,1,52,110,110
+SLV,El Salvador,Chikungunya,2022,52,1,52,154,154
+SLV,El Salvador,Chikungunya,2023,12,1,12,10,10
+SLV,El Salvador,Dengue,2014,53,1,53,53460,53460
+SLV,El Salvador,Dengue,2015,47,1,52,50169,50169
+SLV,El Salvador,Dengue,2016,49,1,52,8789,8789
+SLV,El Salvador,Dengue,2017,50,1,52,4297,4297
+SLV,El Salvador,Dengue,2018,52,1,52,8448,8448
+SLV,El Salvador,Dengue,2019,52,1,52,27470,27470
+SLV,El Salvador,Dengue,2020,53,1,53,5450,5450
+SLV,El Salvador,Dengue,2021,52,1,52,5752,5752
+SLV,El Salvador,Dengue,2022,52,1,52,16542,16542
+SLV,El Salvador,Dengue,2023,12,1,12,1039,1039
+SLV,El Salvador,Zika,2016,43,10,52,7873,7873
+SLV,El Salvador,Zika,2018,52,1,52,481,481
+SLV,El Salvador,Zika,2019,52,1,52,817,817
+SLV,El Salvador,Zika,2020,53,1,53,203,203
+SLV,El Salvador,Zika,2021,52,1,52,121,121
+SLV,El Salvador,Zika,2022,52,1,52,171,171
+SLV,El Salvador,Zika,2023,11,1,12,20,20
+SUR,Suriname,Chikungunya,2013,1,52,52,0,0
+SUR,Suriname,Chikungunya,2014,12,5,53,5534,5534
+SUR,Suriname,Chikungunya,2015,12,4,52,450,450
+SUR,Suriname,Chikungunya,2016,8,4,52,0,0
+SUR,Suriname,Chikungunya,2018,52,1,52,9,9
+SUR,Suriname,Chikungunya,2019,52,1,52,2,2
+SUR,Suriname,Chikungunya,2020,53,1,53,0,0
+SUR,Suriname,Chikungunya,2021,52,1,52,0,0
+SUR,Suriname,Chikungunya,2022,52,1,52,0,0
+SUR,Suriname,Chikungunya,2023,12,1,12,0,0
+SUR,Suriname,Dengue,2014,32,22,53,23,23
+SUR,Suriname,Dengue,2015,32,21,52,15,15
+SUR,Suriname,Dengue,2016,28,18,45,14,14
+SUR,Suriname,Dengue,2017,1,52,52,1,1
+SUR,Suriname,Dengue,2018,52,1,52,123,123
+SUR,Suriname,Dengue,2019,52,1,52,86,86
+SUR,Suriname,Dengue,2020,53,1,53,563,563
+SUR,Suriname,Dengue,2021,52,1,52,10,10
+SUR,Suriname,Dengue,2022,52,1,52,17,17
+SUR,Suriname,Dengue,2023,12,1,12,33,33
+SUR,Suriname,Zika,2016,52,1,52,3031,3031
+SUR,Suriname,Zika,2017,52,1,52,9,9
+SUR,Suriname,Zika,2018,52,1,52,3,3
+SUR,Suriname,Zika,2019,52,1,52,1,1
+SUR,Suriname,Zika,2020,53,1,53,1,1
+SUR,Suriname,Zika,2021,52,1,52,0,0
+SUR,Suriname,Zika,2022,52,1,52,0,0
+SUR,Suriname,Zika,2023,12,1,12,0,0
+TTO,Trinidad and Tobago,Chikungunya,2013,1,52,52,0,0
+TTO,Trinidad and Tobago,Chikungunya,2014,12,5,53,1210,1210
+TTO,Trinidad and Tobago,Chikungunya,2015,12,4,52,71,71
+TTO,Trinidad and Tobago,Chikungunya,2016,9,4,52,0,0
+TTO,Trinidad and Tobago,Dengue,2014,48,6,53,148,148
+TTO,Trinidad and Tobago,Dengue,2015,49,4,52,1687,1687
+TTO,Trinidad and Tobago,Dengue,2016,35,18,52,1801,1801
+TTO,Trinidad and Tobago,Dengue,2017,40,13,52,300,300
+TTO,Trinidad and Tobago,Dengue,2018,43,10,52,123,123
+TTO,Trinidad and Tobago,Dengue,2019,47,6,52,416,416
+TTO,Trinidad and Tobago,Dengue,2020,49,5,53,59,59
+TTO,Trinidad and Tobago,Dengue,2021,44,9,52,20,20
+TTO,Trinidad and Tobago,Dengue,2022,49,4,52,52,52
+TTO,Trinidad and Tobago,Dengue,2023,1,12,12,16,16
+TTO,Trinidad and Tobago,Zika,2016,43,10,52,722,722
+URY,Uruguay,Chikungunya,2013,1,52,52,0,0
+URY,Uruguay,Chikungunya,2014,12,5,53,177,177
+URY,Uruguay,Chikungunya,2015,12,4,52,126,126
+URY,Uruguay,Chikungunya,2016,12,4,52,0,0
+URY,Uruguay,Chikungunya,2018,52,1,52,0,0
+URY,Uruguay,Chikungunya,2019,52,1,52,0,0
+URY,Uruguay,Chikungunya,2020,53,1,53,0,0
+URY,Uruguay,Chikungunya,2021,52,1,52,0,0
+URY,Uruguay,Chikungunya,2022,52,1,52,0,0
+URY,Uruguay,Chikungunya,2023,12,1,12,4,4
+URY,Uruguay,Dengue,2014,53,1,53,0,0
+URY,Uruguay,Dengue,2015,52,1,52,13,13
+URY,Uruguay,Dengue,2016,52,1,52,1769,1769
+URY,Uruguay,Dengue,2017,52,1,52,0,0
+URY,Uruguay,Dengue,2018,52,1,52,0,0
+URY,Uruguay,Dengue,2019,52,1,52,0,0
+URY,Uruguay,Dengue,2020,53,1,53,4,4
+URY,Uruguay,Dengue,2021,52,1,52,0,0
+URY,Uruguay,Dengue,2022,33,20,52,80,80
+URY,Uruguay,Dengue,2023,12,1,12,17,17
+URY,Uruguay,Zika,2017,52,1,52,0,0
+URY,Uruguay,Zika,2018,52,1,52,0,0
+URY,Uruguay,Zika,2019,52,1,52,0,0
+URY,Uruguay,Zika,2020,53,1,53,0,0
+URY,Uruguay,Zika,2021,52,1,52,0,0
+URY,Uruguay,Zika,2022,52,1,52,0,0
+URY,Uruguay,Zika,2023,2,1,2,4,4
+USA,United States of America,Chikungunya,2013,1,52,52,0,0
+USA,United States of America,Chikungunya,2014,12,5,53,19,19
+USA,United States of America,Chikungunya,2015,12,4,52,0,0
+USA,United States of America,Chikungunya,2016,12,4,52,0,0
+USA,United States of America,Chikungunya,2017,12,4,52,0,0
+USA,United States of America,Chikungunya,2018,1,52,52,87,87
+USA,United States of America,Chikungunya,2019,7,1,7,2,2
+USA,United States of America,Chikungunya,2020,53,1,53,0,0
+USA,United States of America,Chikungunya,2021,52,1,52,0,0
+USA,United States of America,Chikungunya,2022,52,1,52,0,0
+USA,United States of America,Chikungunya,2023,12,1,12,0,0
+USA,United States of America,Dengue,2014,53,1,53,668,668
+USA,United States of America,Dengue,2015,52,1,52,945,945
+USA,United States of America,Dengue,2016,52,1,52,990,990
+USA,United States of America,Dengue,2017,52,1,52,453,453
+USA,United States of America,Dengue,2018,51,1,52,331,331
+USA,United States of America,Dengue,2019,52,1,52,1158,1158
+USA,United States of America,Dengue,2020,50,1,53,307,307
+USA,United States of America,Dengue,2021,51,1,52,114,114
+USA,United States of America,Dengue,2022,52,1,52,1156,1156
+USA,United States of America,Dengue,2023,12,1,12,85,85
+USA,United States of America,Zika,2016,1,52,52,224,224
+USA,United States of America,Zika,2017,1,52,52,7,7
+USA,United States of America,Zika,2018,52,1,52,0,0
+USA,United States of America,Zika,2019,52,1,52,0,0
+USA,United States of America,Zika,2020,53,1,53,0,0
+USA,United States of America,Zika,2021,52,1,52,0,0
+USA,United States of America,Zika,2022,50,1,50,5,5
+USA,United States of America,Zika,2023,12,1,12,0,0
+VCT,Saint Vincent and the Grenadines,Chikungunya,2013,1,52,52,0,0
+VCT,Saint Vincent and the Grenadines,Chikungunya,2014,12,5,53,11,11
+VCT,Saint Vincent and the Grenadines,Chikungunya,2015,12,4,52,0,0
+VCT,Saint Vincent and the Grenadines,Chikungunya,2016,12,4,52,155,155
+VCT,Saint Vincent and the Grenadines,Dengue,2014,22,32,53,117,117
+VCT,Saint Vincent and the Grenadines,Dengue,2015,29,24,52,13,13
+VCT,Saint Vincent and the Grenadines,Dengue,2016,48,4,51,237,237
+VCT,Saint Vincent and the Grenadines,Dengue,2017,45,8,52,3,3
+VCT,Saint Vincent and the Grenadines,Dengue,2018,52,1,52,4,4
+VCT,Saint Vincent and the Grenadines,Dengue,2019,49,4,52,11,11
+VCT,Saint Vincent and the Grenadines,Dengue,2020,53,1,53,1790,1790
+VCT,Saint Vincent and the Grenadines,Dengue,2021,52,1,52,115,115
+VCT,Saint Vincent and the Grenadines,Dengue,2022,49,4,52,16,16
+VCT,Saint Vincent and the Grenadines,Dengue,2023,9,4,12,2,2
+VCT,Saint Vincent and the Grenadines,Zika,2016,52,1,52,589,589
+VEN,Venezuela,Chikungunya,2013,1,52,52,0,0
+VEN,Venezuela,Chikungunya,2014,12,5,53,1548,1548
+VEN,Venezuela,Chikungunya,2015,12,4,52,16195,16195
+VEN,Venezuela,Chikungunya,2016,11,4,52,4635,4635
+VEN,Venezuela,Chikungunya,2017,12,4,52,352,352
+VEN,Venezuela,Chikungunya,2018,1,52,52,295,295
+VEN,Venezuela,Chikungunya,2019,52,1,52,180,180
+VEN,Venezuela,Chikungunya,2020,53,1,53,67,67
+VEN,Venezuela,Chikungunya,2021,52,1,52,57,57
+VEN,Venezuela,Chikungunya,2022,52,1,52,189,189
+VEN,Venezuela,Chikungunya,2023,12,1,12,102,102
+VEN,Venezuela,Dengue,2014,53,1,53,87529,87529
+VEN,Venezuela,Dengue,2015,25,28,52,54152,54152
+VEN,Venezuela,Dengue,2016,52,1,52,29268,29268
+VEN,Venezuela,Dengue,2017,52,1,52,8615,8615
+VEN,Venezuela,Dengue,2018,52,1,52,19118,19118
+VEN,Venezuela,Dengue,2019,52,1,52,16015,16015
+VEN,Venezuela,Dengue,2020,53,1,53,6721,6721
+VEN,Venezuela,Dengue,2021,52,1,52,5536,5536
+VEN,Venezuela,Dengue,2022,52,1,52,11409,11409
+VEN,Venezuela,Dengue,2023,12,1,12,2906,2906
+VEN,Venezuela,Zika,2016,43,10,52,61691,61691
+VEN,Venezuela,Zika,2018,52,1,52,209,209
+VEN,Venezuela,Zika,2019,52,1,52,76,76
+VEN,Venezuela,Zika,2020,53,1,53,34,34
+VEN,Venezuela,Zika,2021,52,1,52,46,46
+VEN,Venezuela,Zika,2022,52,1,52,9,9
+VEN,Venezuela,Zika,2023,12,1,12,5,5
+,Anguilla,Chikungunya,2013,1,52,52,0,0
+,Anguilla,Chikungunya,2014,12,5,53,1432,1432
+,Anguilla,Chikungunya,2015,12,4,52,36,36
+,Anguilla,Chikungunya,2016,12,4,52,10,10
+,Anguilla,Dengue,2014,48,6,53,86,86
+,Anguilla,Dengue,2015,49,4,52,8,8
+,Anguilla,Dengue,2016,49,4,52,50,50
+,Anguilla,Dengue,2017,52,1,52,22,22
+,Anguilla,Dengue,2018,52,1,52,1,1
+,Anguilla,Dengue,2019,52,1,52,6,6
+,Anguilla,Dengue,2020,49,5,53,6,6
+,Anguilla,Zika,2016,52,1,52,41,41
+,Anguilla,Zika,2017,52,1,52,12,12
+,Anguilla,Zika,2018,52,1,52,0,0
+,Anguilla,Zika,2019,52,1,52,0,0
+,Aruba,Chikungunya,2013,1,52,52,0,0
+,Aruba,Chikungunya,2014,12,5,53,80,80
+,Aruba,Chikungunya,2015,12,4,52,54,54
+,Aruba,Chikungunya,2016,6,4,48,0,0
+,Aruba,Dengue,2014,26,28,53,400,400
+,Aruba,Dengue,2015,1,52,52,335,335
+,Aruba,Dengue,2016,32,21,52,1319,1319
+,Aruba,Dengue,2017,26,1,52,1734,1734
+,Aruba,Dengue,2018,52,1,52,9,9
+,Aruba,Dengue,2019,49,4,52,106,106
+,Aruba,Dengue,2020,53,1,53,11,11
+,Aruba,Dengue,2021,49,4,52,4,4
+,Aruba,Dengue,2022,45,8,52,11,11
+,Aruba,Dengue,2023,5,8,12,6,6
+,Aruba,Zika,2016,52,1,52,769,769
+,Aruba,Zika,2017,52,1,52,706,706
+,Aruba,Zika,2018,49,4,52,3,3
+,Bermuda,Chikungunya,2013,1,52,52,0,0
+,Bermuda,Chikungunya,2014,12,5,53,0,0
+,Bermuda,Chikungunya,2015,12,4,52,29,29
+,Bermuda,Chikungunya,2016,12,4,52,3,3
+,Bermuda,Chikungunya,2018,52,1,52,0,0
+,Bermuda,Chikungunya,2019,52,1,52,0,0
+,Bermuda,Dengue,2014,53,1,53,1,1
+,Bermuda,Dengue,2015,49,4,52,0,0
+,Bermuda,Dengue,2016,45,8,52,2,2
+,Bermuda,Dengue,2017,52,1,52,0,0
+,Bermuda,Dengue,2018,52,1,52,0,0
+,Bermuda,Dengue,2019,52,1,52,2,2
+,Bermuda,Dengue,2020,53,1,53,0,0
+,Bermuda,Dengue,2021,52,1,52,0,0
+,Bermuda,Dengue,2022,52,1,52,0,0
+,Bermuda,Dengue,2023,12,1,12,0,0
+,Bermuda,Zika,2018,52,1,52,0,0
+,Bermuda,Zika,2019,52,1,52,0,0
+,"Bonaire, Saint Eustatius and Saba",Chikungunya,2013,1,52,52,0,0
+,"Bonaire, Saint Eustatius and Saba",Chikungunya,2014,12,5,53,92,92
+,"Bonaire, Saint Eustatius and Saba",Chikungunya,2015,12,4,52,7,7
+,"Bonaire, Saint Eustatius and Saba",Chikungunya,2016,5,4,21,0,0
+,"Bonaire, Saint Eustatius and Saba",Dengue,2018,52,1,52,0,0
+,"Bonaire, Saint Eustatius and Saba",Dengue,2019,52,1,52,0,0
+,"Bonaire, Saint Eustatius and Saba",Dengue,2020,53,1,53,0,0
+,"Bonaire, Saint Eustatius and Saba",Zika,2016,52,1,52,9,9
+,Cayman Islands,Chikungunya,2013,1,52,52,0,0
+,Cayman Islands,Chikungunya,2014,12,5,53,2673,2673
+,Cayman Islands,Chikungunya,2015,12,4,52,6,6
+,Cayman Islands,Chikungunya,2016,12,4,52,48,48
+,Cayman Islands,Chikungunya,2020,53,1,53,0,0
+,Cayman Islands,Dengue,2014,53,1,53,124,124
+,Cayman Islands,Dengue,2015,52,1,52,40,40
+,Cayman Islands,Dengue,2016,52,1,52,150,150
+,Cayman Islands,Dengue,2017,52,1,52,31,31
+,Cayman Islands,Dengue,2018,52,1,52,24,24
+,Cayman Islands,Dengue,2019,49,4,52,133,133
+,Cayman Islands,Dengue,2020,53,1,53,35,35
+,Cayman Islands,Dengue,2021,52,1,52,1,1
+,Cayman Islands,Dengue,2022,49,4,52,2,2
+,Cayman Islands,Zika,2016,52,1,52,240,240
+,Cayman Islands,Zika,2017,52,1,52,19,19
+,Cayman Islands,Zika,2020,53,1,53,0,0
+,Curaçao,Chikungunya,2013,1,52,52,0,0
+,Curaçao,Chikungunya,2014,12,5,53,0,0
+,Curaçao,Chikungunya,2015,12,4,52,0,0
+,Curaçao,Chikungunya,2016,12,4,52,0,0
+,Curaçao,Dengue,2014,18,36,53,194,194
+,Curaçao,Dengue,2015,52,1,52,0,0
+,Curaçao,Dengue,2016,52,1,52,0,0
+,Curaçao,Dengue,2017,52,1,52,0,0
+,Curaçao,Dengue,2018,52,1,52,0,0
+,Curaçao,Dengue,2019,52,1,52,0,0
+,Curaçao,Dengue,2020,53,1,53,0,0
+,Curaçao,Zika,2016,52,1,52,5966,5966
+,Curaçao,Zika,2017,52,1,52,416,416
+,Montserrat,Chikungunya,2013,1,52,52,0,0
+,Montserrat,Chikungunya,2014,12,5,53,3516,3516
+,Montserrat,Chikungunya,2015,12,4,52,1130,1130
+,Montserrat,Chikungunya,2016,12,4,52,5,5
+,Montserrat,Dengue,2014,53,1,53,17,17
+,Montserrat,Dengue,2015,29,24,52,0,0
+,Montserrat,Dengue,2016,45,8,52,25,25
+,Montserrat,Dengue,2017,52,1,52,0,0
+,Montserrat,Dengue,2018,52,1,52,1,1
+,Montserrat,Dengue,2019,52,1,52,1,1
+,Montserrat,Dengue,2020,53,1,53,0,0
+,Montserrat,Dengue,2021,13,40,52,3,3
+,Montserrat,Dengue,2022,37,16,52,9,9
+,Montserrat,Dengue,2023,12,1,12,2,2
+,Montserrat,Zika,2016,52,1,52,21,21
+,Montserrat,Zika,2017,52,1,52,2,2
+,Saint Barthelemy,Chikungunya,2013,1,52,52,8,8
+,Saint Barthelemy,Chikungunya,2014,12,5,53,3,3
+,Saint Barthelemy,Chikungunya,2015,12,4,52,20,20
+,Saint Barthelemy,Chikungunya,2016,12,4,52,0,0
+,Saint Barthelemy,Chikungunya,2017,9,13,52,3,3
+,Saint Barthelemy,Chikungunya,2022,52,1,52,0,0
+,Saint Barthelemy,Dengue,2014,50,4,53,56,56
+,Saint Barthelemy,Dengue,2015,52,1,52,428,428
+,Saint Barthelemy,Dengue,2016,38,1,38,580,580
+,Saint Barthelemy,Dengue,2017,52,1,52,55,55
+,Saint Barthelemy,Dengue,2018,52,1,52,0,0
+,Saint Barthelemy,Dengue,2019,52,1,52,11,11
+,Saint Barthelemy,Dengue,2020,53,1,53,1616,1616
+,Saint Barthelemy,Dengue,2021,52,1,52,70,70
+,Saint Barthelemy,Dengue,2022,26,27,52,93,93
+,Saint Barthelemy,Dengue,2023,12,1,12,4,4
+,Saint Barthelemy,Zika,2016,52,1,52,331,331
+,Saint Barthelemy,Zika,2018,46,7,52,0,0
+,Saint Barthelemy,Zika,2022,52,1,52,0,0
+,Saint Martin,Chikungunya,2013,1,52,52,89,89
+,Saint Martin,Chikungunya,2014,12,5,53,131,131
+,Saint Martin,Chikungunya,2015,12,4,52,262,262
+,Saint Martin,Chikungunya,2016,12,4,52,18,18
+,Saint Martin,Chikungunya,2017,9,13,52,3,3
+,Saint Martin,Chikungunya,2022,52,1,52,0,0
+,Saint Martin,Dengue,2014,50,4,53,404,404
+,Saint Martin,Dengue,2015,49,4,52,436,436
+,Saint Martin,Dengue,2016,37,16,52,350,350
+,Saint Martin,Dengue,2017,52,1,52,197,197
+,Saint Martin,Dengue,2018,52,1,52,104,104
+,Saint Martin,Dengue,2019,52,1,52,260,260
+,Saint Martin,Dengue,2020,53,1,53,2736,2736
+,Saint Martin,Dengue,2021,52,1,52,172,172
+,Saint Martin,Dengue,2022,26,27,52,35,35
+,Saint Martin,Dengue,2023,12,1,12,10,10
+,Saint Martin,Zika,2016,52,1,52,1780,1780
+,Saint Martin,Zika,2018,46,7,52,0,0
+,Saint Martin,Zika,2022,52,1,52,0,0
+,Sint Maarten,Chikungunya,2013,1,52,52,1,1
+,Sint Maarten,Chikungunya,2014,12,5,53,1389,1389
+,Sint Maarten,Chikungunya,2015,12,4,52,29,29
+,Sint Maarten,Chikungunya,2016,12,4,52,12,12
+,Sint Maarten,Dengue,2014,1,53,53,31,31
+,Sint Maarten,Dengue,2015,5,48,52,13,13
+,Sint Maarten,Dengue,2016,45,8,52,11,11
+,Sint Maarten,Dengue,2017,37,16,52,0,0
+,Sint Maarten,Dengue,2018,41,12,52,29,29
+,Sint Maarten,Dengue,2019,52,1,52,8,8
+,Sint Maarten,Dengue,2020,53,1,53,9,9
+,Sint Maarten,Zika,2016,52,1,52,377,377
+,Sint Maarten,Zika,2017,52,1,52,17,17
+,Turks and Caicos Islands,Chikungunya,2013,1,52,52,0,0
+,Turks and Caicos Islands,Chikungunya,2014,12,5,53,469,469
+,Turks and Caicos Islands,Chikungunya,2015,12,4,52,0,0
+,Turks and Caicos Islands,Chikungunya,2016,12,4,52,22,22
+,Turks and Caicos Islands,Dengue,2014,26,28,53,252,252
+,Turks and Caicos Islands,Dengue,2015,49,4,52,331,331
+,Turks and Caicos Islands,Dengue,2016,45,8,52,484,484
+,Turks and Caicos Islands,Dengue,2017,45,8,52,210,210
+,Turks and Caicos Islands,Dengue,2018,52,1,52,2,2
+,Turks and Caicos Islands,Dengue,2019,52,1,52,19,19
+,Turks and Caicos Islands,Dengue,2020,49,5,53,142,142
+,Turks and Caicos Islands,Dengue,2021,41,12,52,4,4
+,Turks and Caicos Islands,Dengue,2022,52,1,52,3,3
+,Turks and Caicos Islands,Dengue,2023,9,4,12,0,0
+,Turks and Caicos Islands,Zika,2016,52,1,52,194,194
+,Turks and Caicos Islands,Zika,2017,52,1,52,28,28
+,Virgin Islands (UK),Chikungunya,2013,1,52,52,0,0
+,Virgin Islands (UK),Chikungunya,2014,12,5,53,0,0
+,Virgin Islands (UK),Chikungunya,2015,12,4,52,0,0
+,Virgin Islands (UK),Chikungunya,2016,12,4,52,11,11
+,Virgin Islands (UK),Dengue,2014,53,1,53,239,239
+,Virgin Islands (UK),Dengue,2015,39,1,39,162,162
+,Virgin Islands (UK),Dengue,2016,52,1,52,100,100
+,Virgin Islands (UK),Dengue,2017,52,1,52,67,67
+,Virgin Islands (UK),Dengue,2018,52,1,52,60,60
+,Virgin Islands (UK),Dengue,2019,49,4,52,78,78
+,Virgin Islands (UK),Dengue,2020,50,4,53,44,44
+,Virgin Islands (UK),Dengue,2021,49,4,52,14,14
+,Virgin Islands (UK),Dengue,2022,41,12,52,27,27
+,Virgin Islands (UK),Dengue,2023,12,1,12,1,1
+,Virgin Islands (UK),Zika,2016,52,1,52,127,127
+,Virgin Islands (UK),Zika,2017,52,1,52,0,0
+,Virgin Islands (UK),Zika,2018,52,1,52,0,0
+,Virgin Islands (US),Chikungunya,2013,1,52,52,0,0
+,Virgin Islands (US),Chikungunya,2014,12,5,53,36915,36915
+,Virgin Islands (US),Chikungunya,2015,12,4,52,13,13
+,Virgin Islands (US),Chikungunya,2016,12,4,52,0,0
+,Virgin Islands (US),Chikungunya,2019,52,1,52,0,0
+,Virgin Islands (US),Chikungunya,2020,53,1,53,0,0
+,Virgin Islands (US),Chikungunya,2021,52,1,52,0,0
+,Virgin Islands (US),Chikungunya,2022,52,1,52,0,0
+,Virgin Islands (US),Chikungunya,2023,12,1,12,0,0
+,Virgin Islands (US),Dengue,2014,53,1,53,19,19
+,Virgin Islands (US),Dengue,2015,52,1,52,3,3
+,Virgin Islands (US),Dengue,2016,52,1,52,11,11
+,Virgin Islands (US),Dengue,2017,52,1,52,1,1
+,Virgin Islands (US),Dengue,2018,52,1,52,0,0
+,Virgin Islands (US),Dengue,2019,52,1,52,0,0
+,Virgin Islands (US),Dengue,2020,53,1,53,0,0
+,Virgin Islands (US),Dengue,2021,52,1,52,0,0
+,Virgin Islands (US),Dengue,2022,52,1,52,0,0
+,Virgin Islands (US),Dengue,2023,12,1,12,0,0
+,Virgin Islands (US),Zika,2016,52,1,52,456,456
+,Virgin Islands (US),Zika,2018,52,1,52,2,2
+,Virgin Islands (US),Zika,2019,52,1,52,0,0
+,Virgin Islands (US),Zika,2020,53,1,53,0,0
+,Virgin Islands (US),Zika,2021,52,1,52,0,0
+,Virgin Islands (US),Zika,2022,52,1,52,0,0
+,Virgin Islands (US),Zika,2023,12,1,12,0,0
